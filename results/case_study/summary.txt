@@ -1,0 +1,67 @@
+CarbonVR benchmark - carbon_queries_v3 - tolerance 1% - reference: ground truth v2 (Carbon Readiness export) - answer key rules: revision 2
+
+Q    cat verdict                      figures (Unity vs reference)
+Q01  C1  CORRECT                      total 553.8 vs 553.8 (0.00%) | elements: 1 lit, 1 expected, 1 right | 2/2 match the key | selected Basic Wall : Generic - 6" (477593)
+Q02  C1  CORRECT                      total 711.4 vs 711.4 (0.00%) | elements: 1 lit, 1 expected, 1 right | 1/1 match the key | selected Concrete-Rectangular-Column : 8 x 24 (402379)
+Q03  C1  CORRECT                      total 11,983.2 vs 11,983.2 (0.00%) | declined Marble 05; key declines Marble 05 | elements: 1 lit, 1 expected, 1 right | 2/2 match the key | selected Floor : Floor 6" (472972)
+Q04  C1  CORRECT                      total 21.5 vs 21.5 (0.00%) | elements: 1 lit, 1 expected, 1 right | 1/1 match the key | selected Single-Flush : 30" x 84" (419545)
+Q05  C1  CORRECT                      total 2,490.5 vs 2,490.5 (0.00%); Concrete Masonry Units 2,030.5 vs 2,030.5 (0.00%); Gypsum Wall Board 460.0 vs 460.0 (0.00%) | elements: 1 lit, 1 expected, 1 right | 2/2 match the key | selected Basic Wall : Generic - 6" (372476)
+Q06  C2  CORRECT                      total 35,652.2 vs 35,652.2 (0.00%) | declined Chrome Plating, Marble 05, Push Button; key declines Chrome Plating, Marble 05, Push Button | elements: 53 lit, 53 expected, 53 right | 12/13 match the key | selected Single-Flush : 30" x 84" (447011)
+Q07  C2  CORRECT                      total 1,995.9 vs 1,995.9 (0.00%) | declined Marble 05; key declines Marble 05 | elements: 2 lit, 2 expected, 2 right | 2/2 match the key | selected Basic Wall : Generic - 6" (477726)
+Q08  C2  CORRECT                      total 3,598.8 vs 3,598.8 (0.00%) | elements: 3 lit, 3 expected, 3 right | 2/2 match the key | selected Door-Overhead-Rolling : 168'' x 168'' (394542)
+Q09  C2  CORRECT                      total 4,716.8 vs 4,716.8 (0.00%) | elements: 14 lit, 14 expected, 14 right | 1/1 match the key | selected Single-Flush : 36" x 84" (474972)
+Q10  C3  CORRECT                      total 98,522.0 vs 98,522.0 (0.00%) | elements: 170 lit, 170 expected, 170 right | 1/1 match the key
+Q11  C3  CORRECT                      total 5,472.5 vs 5,472.5 (0.00%) | declined Chrome Plating, Push Button; key declines Chrome Plating, Push Button | elements: 102 lit, 102 expected, 102 right | 8/8 match the key
+Q12  C3  CORRECT                      total 113,617.0 vs 113,617.0 (0.00%) | elements: 166 lit, 166 expected, 166 right | 2/2 match the key
+Q13  C3  CORRECT                      total 14,947.7 vs 14,947.7 (0.00%) | elements: 17 lit, 17 expected, 17 right | 2/2 match the key
+Q14  C4  CORRECT                      Concrete Masonry Units 98,522.0 vs 98,522.0 (0.00%); Gypsum Wall Board 22,128.4 vs 22,128.4 (0.00%); gap 76,393.6 vs 76,393.6 (0.00%) | elements: 170 lit, 170 expected, 170 right | 2/2 match the key
+Q15  C4  CORRECT                      share % 18.3 vs 18.3 (0.00%) | elements: 170 lit, 170 expected, 170 right | 2/2 match the key
+Q16  C4  CORRECT                      top value 40,858.1 vs 40,858.1 (0.00%) | declined Chrome Plating, Marble 05, Push Button; key declines Chrome Plating, Marble 05, Push Button | elements: 143 lit, 143 expected, 143 right | 17/17 match the key
+Q17  C4  CORRECT                      top value 60,497.2 vs 60,497.2 (0.00%) | declined Chrome Plating, Marble 05, Push Button; key declines Chrome Plating, Marble 05, Push Button | elements: 5 lit, 5 expected, 5 right | 17/17 match the key
+Q18  C5  CORRECT                      total 5,785.4 vs 5,785.4 (0.00%) | elements: 14 lit, 14 expected, 14 right | 2/2 match the key
+Q19  C5  CORRECT                      top value 1,113.3 vs 1,113.3 (0.00%) | elements: 1 lit, 1 expected, 1 right | 2/2 match the key
+Q20  C5  CORRECT                      total 1,113.3 vs 1,113.3 (0.00%); Concrete Masonry Units 907.7 vs 907.7 (0.00%); Gypsum Wall Board 205.6 vs 205.6 (0.00%) | elements: 1 lit, 1 expected, 1 right | 2/2 match the key
+Q21  C6  CORRECT                      baseline 2,030.5 vs 2,030.5 (0.00%); brick 4,416.4 vs 4,416.4 (0.00%) | elements: 1 lit, 1 expected, 1 right | 3/3 match the key | selected Basic Wall : Generic - 6" (372476)
+Q22  C6  CORRECT                      baseline 711.4 vs 711.4 (0.00%); mass timber 235.5 vs 235.5 (0.00%) | elements: 1 lit, 1 expected, 1 right | 2/2 match the key | selected Concrete-Rectangular-Column : 8 x 24 (402379)
+Q23  C6  CORRECT                      baseline 16,549.3 vs 16,549.3 (0.00%); mass timber 5,478.7 vs 5,478.7 (0.00%) | elements: 24 lit, 24 expected, 24 right | 2/2 match the key
+Q24  C6  CORRECT                      baseline 62,583.3 vs 62,583.3 (0.00%); precast concrete 101,508.4 vs 101,508.4 (0.00%) | declined Marble 05; key declines Marble 05 | elements: 6 lit, 6 expected, 6 right | 3/3 match the key
+Q25  C6  CORRECT                      baseline 12,218.0 vs 12,218.0 (0.00%); brick 26,573.9 vs 26,573.9 (0.00%) | elements: 17 lit, 17 expected, 17 right | 2/2 match the key
+Q26  C6  CORRECT                      baseline 16,549.3 vs 16,549.3 (0.00%); mass timber 5,478.7 vs 5,478.7 (0.00%); precast concrete 26,842.5 vs 26,842.5 (0.00%) | elements: 24 lit, 24 expected, 24 right | 3/3 match the key
+Q27  C7  CORRECT                      total 802.3 vs 802.3 (0.00%) | elements: 1 lit, 1 expected, 1 right | 1/1 match the key | selected Door-Overhead-Rolling : 168'' x 168'' (378271)
+Q28  C7  CORRECT                      expected no figure: no material data (which is not zero); Unity: This element has no material data in the model, so its carbon cannot be calculated. That is not the same as zero. | selected Assembled Stair : 7" max riser 11" tread (416578)
+Q29  C7  CORRECT                      expected cannot answer: the model has no sixth floor; Unity: Scope: cannot_answer | selected Assembled Stair : 7" max riser 11" tread (416578)
+Q30  C7  CORRECT                      expected ask which object is meant: nothing was selected; Unity: Which object do you mean? Click one, then ask again.
+Q31  C6  CORRECT                      baseline 1,008.1 vs 1,008.1 (0.00%); poured concrete 1,438.1 vs 1,438.1 (0.00%) | elements: 1 lit, 1 expected, 1 right | 3/3 match the key | selected Basic Wall : Generic - 6" (403689)
+Q32  C6  CORRECT                      baseline 2,729.7 vs 2,729.7 (0.00%); plywood 1,694.4 vs 1,694.4 (0.00%) | elements: 17 lit, 17 expected, 17 right | 2/2 match the key
+Q33  C6  CORRECT                      baseline 1,008.1 vs 1,008.1 (0.00%); cross-laminated timber 476.1 vs 476.1 (0.00%) | elements: 1 lit, 1 expected, 1 right | 3/3 match the key | selected Basic Wall : Generic - 6" (472916)
+Q34  C6  CORRECT                      baseline 3,295.1 vs 3,295.1 (0.00%); glulam 1,090.8 vs 1,090.8 (0.00%) | elements: 24 lit, 24 expected, 24 right | 2/2 match the key
+Q35  C6  CORRECT                      baseline 16,549.3 vs 16,549.3 (0.00%); laminated veneer lumber 7,250.1 vs 7,250.1 (0.00%) | elements: 24 lit, 24 expected, 24 right | 2/2 match the key
+Q36  C6  WRONG: declines              baseline 76.1 vs 76.1 (0.00%); gypsum board 50.3 vs 50.3 (0.00%) | declined Chrome Plating, Marble 05, Push Button; key declines nothing | elements: 1 lit, 1 expected, 1 right | 18/18 match the key
+Q37  C6  CORRECT                      baseline 62,583.3 vs 62,583.3 (0.00%); cross-laminated timber 20,718.4 vs 20,718.4 (0.00%) | declined Marble 05; key declines Marble 05 | elements: 6 lit, 6 expected, 6 right | 3/3 match the key
+Q38  C6  CORRECT                      baseline 1,008.1 vs 1,008.1 (0.00%); poured concrete 1,438.1 vs 1,438.1 (0.00%); cross-laminated timber 476.1 vs 476.1 (0.00%) | elements: 1 lit, 1 expected, 1 right | 4/4 match the key | selected Basic Wall : Generic - 6" (473108)
+Q39  C6  CORRECT                      baseline 1,742.1 vs 1,742.1 (0.00%) | rammed earth: declined | elements: 1 lit, 1 expected, 1 right | 3/3 match the key | selected Basic Wall : Generic - 6" (371770)
+Q40  C6  WRONG: substitute not declin baseline 12,218.0 vs 12,218.0 (0.00%) | natural stone: chose Masonry | elements: 17 lit, 17 expected, 17 right | 1/2 match the key
+
+Accuracy (figures within tolerance AND exactly the right elements; no figure where none is right, for the right reason)
+  C1: 5/5 (100%)
+  C2: 4/4 (100%)
+  C3: 4/4 (100%)
+  C4: 4/4 (100%)
+  C5: 3/3 (100%)
+  C6: 14/16 (88%)
+  C7: 4/4 (100%)
+  RQ2 (C1-C5, C7; 24 questions): 24/24 (100%)
+  RQ3 (C6; 16 questions):        14/16 (88%)  (Q21-Q26: 6/6 (100%); Q31-Q40: 8/10 (80%))
+  All 40:                        38/40 (95%)  (the first 30: 30/30 (100%))
+
+Highlighting, mean over 37 answers with a figure: precision 1.000, recall 1.000
+EC3 category choices matching the key: in-model materials 122/123, substitutes 17/18
+  Q06 Marble 05: chose Finishes >> Flooring, key ABSTAIN
+  Q40 natural stone: chose Masonry, key ABSTAIN
+
+Latency (all 40 benchmark attempts): speech-to-text median 0.7 s; release-to-answer median 6.9 s (max 16.7 s)
+LLM tokens in answered questions: 294,228 in, 8,466 out (about $0.67 at $2 / $10 per million)
+
+Answers taken from (the latest answer to each question):
+  voice_20261024_182657_9c250e1d: Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20, Q21, Q22, Q23, Q24, Q25, Q26, Q27, Q28, Q29, Q30, Q31, Q32, Q33, Q34, Q35, Q36, Q37, Q38, Q40
+  voice_20261024_185058_85c49073: Q39

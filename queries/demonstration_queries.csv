@@ -1,0 +1,11 @@
+﻿paper_id,log_id,category,category_name,question,selected_object,asked_right_after
+D1,D01,C1,Selected object,How much carbon is in this roof?,Roof,
+D2,D02,C1,Selected object,What's the embodied carbon of this beam?,Beam,
+D3,D03,C3,Attribute filter,How much carbon is in all the beams?,none,
+D4,D04,C3,Attribute filter,What's the carbon of all the aluminium in this building?,none,
+D5,D05,C3,Attribute filter,How much carbon is in the asphalt?,none,
+D6,D11,C3,Attribute filter,How much carbon is in the stainless steel?,none,
+D7,D12,C5,Multi-turn follow-up,And just the beams?,none,D6
+D8,D13,C4,Ranking and comparison,Which beam carries the most embodied carbon?,none,
+D9,D09,C6,Material substitution,What if this roof were cross-laminated timber instead?,Roof,
+D10,D10,C7,Abstention and clarification,How much carbon is in the elevator?,none,

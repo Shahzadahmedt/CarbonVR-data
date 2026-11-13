@@ -1,0 +1,14 @@
+CarbonVR demonstration - D01-D10 - v2 - ReUniXchange export - tolerance 1% - reference: ground truth demo (one for both exports)
+
+D01  C1  WRONG: no figure for Aluminu No material could be converted, so there is no carbon figure. | declined Aluminum-Bison-White; key declines nothing
+D02  C1  WRONG: no figure for Metal - No material could be converted, so there is no carbon figure. | declined Metal - Stainless Steel,Polished; key declines nothing
+D03  C3  WRONG: no figure for Metal - Range, EC3 20th to 80th percentile: 3,614 to 11,253 kgCO2e | declined Metal - Stainless Steel,Polished; key declines nothing
+D04  C3  WRONG: no figure for Aluminu No material could be converted, so there is no carbon figure. | declined Aluminum-Bison-White; key declines nothing
+D05  C3  WRONG: no figure for Asphalt No material could be converted, so there is no carbon figure. | declined Asphalt, Bitumen; key declines nothing
+D09  C6  WRONG: no figure for Aluminu Incomplete - Cross-laminated timber instead of Aluminum-Bison-White: 0.0 -> 28,324.6 kgCO2e, +28,324.6 kgCO2e. | declined Aluminum-Bison-White; key declines nothing
+D10  C7  CORRECT                      expected cannot answer: the model has no lift; Unity: Scope: cannot_answer
+D11  C3  WRONG: no figure for Metal - No material could be converted, so there is no carbon figure. | declined Metal - Stainless Steel,Polished, Stainless Steel, Brushed; key declines nothing
+D12  C5  WRONG: no figure for Metal - No material could be converted, so there is no carbon figure. | declined Metal - Stainless Steel,Polished; key declines nothing
+D13  C4  WRONG: no figure for Metal - Incomplete - Structural Framing: UB305x165x40 (element 709192), New Factory wall Height 1 carries the most: 2,168.0 kgCO2e, of 31 elements. | declined Metal - Stainless Steel,Polished; key declines nothing
+
+Correct: 1/10 (10%)

@@ -1,0 +1,1069 @@
+﻿element_id,element_category,material_name,volume_m3,mass_kg,ec3_category,status
+371123,Walls,Concrete Masonry Units,5.078154488832022,12224.700816935936,CMU,computed
+371123,Walls,Gypsum Wall Board,0.8463590814720032,930.9949896192036,Finishes >> Gypsum,computed
+371770,Walls,Concrete Masonry Units,7.518122770176016,18098.46505704359,CMU,computed
+371770,Walls,Gypsum Wall Board,1.2530204616960021,1378.3225078656023,Finishes >> Gypsum,computed
+372176,Walls,Concrete Masonry Units,5.026338592464022,12099.963802326944,CMU,computed
+372176,Walls,Gypsum Wall Board,0.8377230987440033,921.4954086184036,Finishes >> Gypsum,computed
+372225,Walls,Concrete Masonry Units,8.529466811999866,20533.085421878313,CMU,computed
+372225,Walls,Gypsum Wall Board,1.4215778019999772,1563.735582199975,Finishes >> Gypsum,computed
+372476,Walls,Concrete Masonry Units,8.762982474000037,21095.230411814886,CMU,computed
+372476,Walls,Gypsum Wall Board,1.4604970790000054,1606.5467869000058,Finishes >> Gypsum,computed
+372533,Structural Columns,"Concrete, Cast-in-Place gray",2.0765687500800043,4998.948289453346,Concrete >> ReadyMix,computed
+372533,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+373182,Walls,Concrete Masonry Units,8.529466811999985,20533.0854218786,CMU,computed
+373182,Walls,Gypsum Wall Board,1.421577801999997,1563.7355821999965,Finishes >> Gypsum,computed
+373231,Floors,"Concrete, Cast-in-Place gray",8.956136797368053,21560.21307822738,Concrete >> ReadyMix,computed
+373231,Floors,Marble 05,1.4926894662280086,3880.9926121928224,ABSTAIN,declined
+373687,Floors,"Concrete, Cast-in-Place gray",35.36361185328005,85131.23727593198,Concrete >> ReadyMix,computed
+373687,Floors,Marble 05,5.893935308880007,15324.231803088018,ABSTAIN,declined
+373909,Walls,Concrete Masonry Units,0.6759663899999984,1627.261812973087,CMU,computed
+373909,Walls,Gypsum Wall Board,0.11266106499999969,123.92717149999966,Finishes >> Gypsum,computed
+373971,Walls,Concrete Masonry Units,0.3298715983200006,794.1037647308699,CMU,computed
+373971,Walls,Gypsum Wall Board,0.054978599720000076,60.476459692000084,Finishes >> Gypsum,computed
+374219,Walls,Concrete Masonry Units,8.232139922784008,19817.326916797836,CMU,computed
+374219,Walls,Gypsum Wall Board,1.3720233204640007,1509.2256525104008,Finishes >> Gypsum,computed
+374384,Walls,Concrete Masonry Units,3.834572975999997,9231.012466320071,CMU,computed
+374384,Walls,Gypsum Wall Board,0.6390954959999992,703.0050455999991,Finishes >> Gypsum,computed
+374459,Walls,Concrete Masonry Units,0.4159036843199997,1001.2098136547155,CMU,computed
+374459,Walls,Gypsum Wall Board,0.06931728071999993,76.24900879199993,Finishes >> Gypsum,computed
+374502,Walls,Concrete Masonry Units,0.5776440060000012,1390.5691856315534,CMU,computed
+374502,Walls,Gypsum Wall Board,0.09627400100000018,105.9014011000002,Finishes >> Gypsum,computed
+374855,Walls,Concrete Masonry Units,3.613686854400028,8699.27071700712,CMU,computed
+374855,Walls,Gypsum Wall Board,0.5162409792000038,567.8650771200041,Finishes >> Gypsum,computed
+375086,Walls,Concrete Masonry Units,8.479322396160018,20412.372181934497,CMU,computed
+375086,Walls,Gypsum Wall Board,1.211331770880002,1332.4649479680022,Finishes >> Gypsum,computed
+375494,Walls,Concrete Masonry Units,7.873656510720017,18954.345597510604,CMU,computed
+375494,Walls,Gypsum Wall Board,1.1248080729600018,1237.2888802560021,Finishes >> Gypsum,computed
+375556,Walls,Concrete Masonry Units,5.450992968960007,13122.239259815022,CMU,computed
+375556,Walls,Gypsum Wall Board,0.7787132812800005,856.5846094080006,Finishes >> Gypsum,computed
+377580,Walls,Concrete Masonry Units,1.6664165515274985,4011.5840948941313,CMU,computed
+377580,Walls,Gypsum Wall Board,0.27773609192124965,305.5097011133746,Finishes >> Gypsum,computed
+378271,Doors,"Steel, Paint Finish, Ivory, Matte",0.05096160166004971,400,Steel,computed
+394084,Walls,Concrete Masonry Units,0.06607264204799965,159.05744557351437,CMU,computed
+394084,Walls,Gypsum Wall Board,0.011012107007999938,12.113317708799931,Finishes >> Gypsum,computed
+394542,Doors,"Steel, Paint Finish, Ivory, Matte",0.05096160166004971,400,Steel,computed
+394827,Doors,"Steel, Paint Finish, Ivory, Matte",0.05096160166004971,400,Steel,computed
+395286,Structural Columns,"Concrete, Cast-in-Place gray",2.0765687500800087,4998.948289453357,Concrete >> ReadyMix,computed
+395286,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+395759,Structural Columns,"Concrete, Cast-in-Place gray",2.076568750079998,4998.94828945333,Concrete >> ReadyMix,computed
+395759,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+395961,Structural Columns,"Concrete, Cast-in-Place gray",2.0765687500799985,4998.948289453332,Concrete >> ReadyMix,computed
+395961,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+396074,Structural Columns,"Concrete, Cast-in-Place gray",2.0765687500800087,4998.948289453357,Concrete >> ReadyMix,computed
+396074,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+396483,Structural Columns,"Concrete, Cast-in-Place gray",2.076568750080001,4998.9482894533385,Concrete >> ReadyMix,computed
+396483,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+396574,Structural Columns,"Concrete, Cast-in-Place gray",2.0765687500799968,4998.948289453328,Concrete >> ReadyMix,computed
+396574,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+396797,Structural Columns,"Concrete, Cast-in-Place gray",2.0765687500800003,4998.948289453336,Concrete >> ReadyMix,computed
+396797,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+396948,Structural Columns,"Concrete, Cast-in-Place gray",2.076568750080009,4998.948289453358,Concrete >> ReadyMix,computed
+396948,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+397257,Structural Columns,"Concrete, Cast-in-Place gray",2.0765687500799968,4998.948289453328,Concrete >> ReadyMix,computed
+397257,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+397370,Structural Columns,"Concrete, Cast-in-Place gray",2.0765687500799968,4998.948289453328,Concrete >> ReadyMix,computed
+397370,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+397491,Structural Columns,"Concrete, Cast-in-Place gray",2.0765687500799968,4998.948289453328,Concrete >> ReadyMix,computed
+397491,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+397584,Structural Columns,"Concrete, Cast-in-Place gray",2.0765687500799968,4998.948289453328,Concrete >> ReadyMix,computed
+397584,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+397756,Structural Columns,"Concrete, Cast-in-Place gray",2.0765687500800043,4998.948289453346,Concrete >> ReadyMix,computed
+397756,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+398102,Structural Columns,"Concrete, Cast-in-Place gray",2.076568750079993,4998.9482894533185,Concrete >> ReadyMix,computed
+398102,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+398562,Structural Columns,"Concrete, Cast-in-Place gray",2.0765687500799968,4998.948289453328,Concrete >> ReadyMix,computed
+398562,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+398686,Structural Columns,"Concrete, Cast-in-Place gray",2.0765687500799994,4998.948289453334,Concrete >> ReadyMix,computed
+398686,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+399208,Structural Columns,"Concrete, Cast-in-Place gray",2.0765687500800043,4998.948289453346,Concrete >> ReadyMix,computed
+399208,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+399362,Structural Columns,"Concrete, Cast-in-Place gray",2.0765687500799994,4998.948289453334,Concrete >> ReadyMix,computed
+399362,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+399839,Structural Columns,"Concrete, Cast-in-Place gray",2.1520803409919993,5180.728227251637,Concrete >> ReadyMix,computed
+399839,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+400282,Structural Columns,"Concrete, Cast-in-Place gray",2.152080340992009,5180.72822725166,Concrete >> ReadyMix,computed
+400282,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+401265,Structural Columns,"Concrete, Cast-in-Place gray",2.076568750079998,4998.94828945333,Concrete >> ReadyMix,computed
+401265,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+402195,Structural Columns,"Concrete, Cast-in-Place gray",2.0765687500799994,4998.948289453334,Concrete >> ReadyMix,computed
+402195,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+402379,Structural Columns,"Concrete, Cast-in-Place gray",2.1520803409920064,5180.728227251654,Concrete >> ReadyMix,computed
+402379,Structural Columns,Gypsum Wall Board,0,0,Finishes >> Gypsum,no_quantity
+403392,Walls,Concrete Masonry Units,5.968052094997058,14366.961753856973,CMU,computed
+403392,Walls,Gypsum Wall Board,0.9946753491661762,1094.142884082794,Finishes >> Gypsum,computed
+403575,Walls,Concrete Masonry Units,8.786294791161684,21151.350426138473,CMU,computed
+403575,Walls,Gypsum Wall Board,1.4643824651936144,1610.8207117129757,Finishes >> Gypsum,computed
+403689,Walls,Concrete Masonry Units,4.3504245058930495,10472.827900011547,CMU,computed
+403689,Walls,Gypsum Wall Board,0.7250707509821747,797.5778260803921,Finishes >> Gypsum,computed
+403916,Walls,Concrete Masonry Units,7.846722781479838,18889.507715447413,CMU,computed
+403916,Walls,Gypsum Wall Board,1.307787130246639,1438.565843271303,Finishes >> Gypsum,computed
+408716,Walls,Concrete Masonry Units,1.2760278995520014,3071.796917638516,CMU,computed
+408716,Walls,Gypsum Wall Board,0.2126713165920002,233.9384482512002,Finishes >> Gypsum,computed
+408828,Walls,Concrete Masonry Units,0.9149881055039827,2202.661590040334,CMU,computed
+408828,Walls,Gypsum Wall Board,0.15249801758399703,167.74781934239672,Finishes >> Gypsum,computed
+409053,Walls,Concrete Masonry Units,2.6228479155839985,6314.012526962931,CMU,computed
+409053,Walls,Gypsum Wall Board,0.4371413192639995,480.8554511903995,Finishes >> Gypsum,computed
+410597,Walls,Concrete Masonry Units,0.4822344226260047,1160.8885773750144,CMU,computed
+410597,Walls,Gypsum Wall Board,0.08037240377100076,88.40964414810084,Finishes >> Gypsum,computed
+410759,Walls,Concrete Masonry Units,2.751453593856009,6623.606483525691,CMU,computed
+410759,Walls,Gypsum Wall Board,0.4585755989760012,504.4331588736013,Finishes >> Gypsum,computed
+411316,Walls,Concrete Masonry Units,2.3251891883220113,5597.455184264865,CMU,computed
+411316,Walls,Gypsum Wall Board,0.3875315313870017,426.28468452570183,Finishes >> Gypsum,computed
+411609,Walls,Concrete Masonry Units,0.7091010334079967,1707.027228387182,CMU,computed
+411609,Walls,Gypsum Wall Board,0.11818350556799942,130.00185612479936,Finishes >> Gypsum,computed
+411692,Walls,Concrete Masonry Units,1.2046458487679828,2899.9580701885125,CMU,computed
+411692,Walls,Gypsum Wall Board,0.20077430812799704,220.85173894079674,Finishes >> Gypsum,computed
+412955,Walls,Concrete Masonry Units,5.0846437661759865,12240.322530340392,CMU,computed
+412955,Walls,Gypsum Wall Board,0.8474406276959973,932.184690465597,Finishes >> Gypsum,computed
+413219,Walls,Concrete Masonry Units,1.4028637749119828,3377.1304069090584,CMU,computed
+413219,Walls,Gypsum Wall Board,0.23381062915199702,257.1916920671967,Finishes >> Gypsum,computed
+413265,Walls,Concrete Masonry Units,2.325189188322007,5597.455184264854,CMU,computed
+413265,Walls,Gypsum Wall Board,0.3875315313870009,426.284684525701,Finishes >> Gypsum,computed
+414423,Walls,Concrete Masonry Units,2.4511367358836176,5900.650191615177,CMU,computed
+414423,Walls,Gypsum Wall Board,0.408522789313936,449.3750682453296,Finishes >> Gypsum,computed
+414545,Walls,Concrete Masonry Units,5.175493648991985,12459.026518003971,CMU,computed
+414545,Walls,Gypsum Wall Board,0.8625822748319971,948.8405023151969,Finishes >> Gypsum,computed
+414817,Walls,Concrete Masonry Units,0.5341486413780202,1285.8622846113851,CMU,computed
+414817,Walls,Gypsum Wall Board,0.08902477356300334,97.92725091930367,Finishes >> Gypsum,computed
+414868,Walls,Concrete Masonry Units,1.2760278995519914,3071.796917638492,CMU,computed
+414868,Walls,Gypsum Wall Board,0.2126713165919985,233.93844825119837,Finishes >> Gypsum,computed
+414869,Walls,Concrete Masonry Units,1.005837988319989,2421.365577703933,CMU,computed
+414869,Walls,Gypsum Wall Board,0.16763966471999817,184.403631191998,Finishes >> Gypsum,computed
+414870,Walls,Concrete Masonry Units,2.622847915584,6314.012526962934,CMU,computed
+414870,Walls,Gypsum Wall Board,0.4371413192639998,480.8554511903998,Finishes >> Gypsum,computed
+414871,Walls,Concrete Masonry Units,2.8552820313600007,6873.553897998338,CMU,computed
+414871,Walls,Gypsum Wall Board,0.47588033855999984,523.4683724159999,Finishes >> Gypsum,computed
+414872,Walls,Concrete Masonry Units,2.325189188322008,5597.455184264858,CMU,computed
+414872,Walls,Gypsum Wall Board,0.3875315313870012,426.2846845257013,Finishes >> Gypsum,computed
+414873,Walls,Concrete Masonry Units,0.7091010334080162,1707.0272283872291,CMU,computed
+414873,Walls,Gypsum Wall Board,0.11818350556800264,130.0018561248029,Finishes >> Gypsum,computed
+414874,Walls,Concrete Masonry Units,1.2046458487679603,2899.958070188459,CMU,computed
+414874,Walls,Gypsum Wall Board,0.20077430812799327,220.8517389407926,Finishes >> Gypsum,computed
+414875,Walls,Concrete Masonry Units,1.4028637749119655,3377.1304069090165,CMU,computed
+414875,Walls,Gypsum Wall Board,0.23381062915199413,257.19169206719357,Finishes >> Gypsum,computed
+414876,Walls,Concrete Masonry Units,2.325189188321999,5597.455184264835,CMU,computed
+414876,Walls,Gypsum Wall Board,0.38753153138699964,426.2846845256996,Finishes >> Gypsum,computed
+414965,Walls,Concrete Masonry Units,2.0278622991060073,4881.696679184038,CMU,computed
+414965,Walls,Gypsum Wall Board,0.337977049851001,371.7747548361011,Finishes >> Gypsum,computed
+414969,Walls,Concrete Masonry Units,2.027862299106002,4881.696679184024,CMU,computed
+414969,Walls,Gypsum Wall Board,0.3379770498510002,371.7747548361002,Finishes >> Gypsum,computed
+415494,Walls,Concrete Masonry Units,0.6000266135783835,1444.4510991791537,CMU,computed
+415494,Walls,Gypsum Wall Board,0.10000443559639718,110.0048791560369,Finishes >> Gypsum,computed
+415815,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+415815,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+415913,Walls,Concrete Masonry Units,0.9202975142399994,2215.4429919168174,CMU,computed
+415913,Walls,Gypsum Wall Board,0.15338291903999984,168.72121094399984,Finishes >> Gypsum,computed
+416000,Walls,Concrete Masonry Units,0.6748848437759999,1624.6581940723336,CMU,computed
+416000,Walls,Gypsum Wall Board,0.11248080729599993,123.72888802559993,Finishes >> Gypsum,computed
+416229,Walls,Concrete Masonry Units,0.9202975142400038,2215.4429919168283,CMU,computed
+416229,Walls,Gypsum Wall Board,0.15338291904000056,168.72121094400063,Finishes >> Gypsum,computed
+416230,Walls,Concrete Masonry Units,0.6748848437759911,1624.6581940723127,CMU,computed
+416230,Walls,Gypsum Wall Board,0.11248080729599846,123.72888802559831,Finishes >> Gypsum,computed
+419408,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+419408,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+419494,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+419494,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+419545,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+419545,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+419624,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+419624,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+419640,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+419640,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+419696,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+419696,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+419792,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+419792,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+419825,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+419825,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+419884,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+419884,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+419931,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+419931,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+420006,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+420006,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+420008,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+420008,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+420009,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+420009,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+420010,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+420010,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+420011,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+420011,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+420012,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+420012,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+420013,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+420013,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+420014,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+420014,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+420015,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+420015,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+420016,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+420016,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+420017,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+420017,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+420024,Floors,"Concrete, Cast-in-Place gray",36.251104802846314,87267.70945484022,Concrete >> ReadyMix,computed
+420024,Floors,Marble 05,6.041850800474385,15708.8120812334,ABSTAIN,declined
+422698,Doors,Metal - Stainless,0.009457755359394703,75,Steel,computed
+422698,Doors,Chrome Plating,0.00029069498382748745,2.034864886792412,Negligible,declined
+422698,Doors,Push Button,5.444511367934255e-05,,Negligible,declined
+422823,Doors,Metal - Stainless,0.009457755359394703,75,Steel,computed
+422823,Doors,Chrome Plating,0.00029069498382748745,2.034864886792412,Negligible,declined
+422823,Doors,Push Button,5.444511367934255e-05,,Negligible,declined
+428330,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+428330,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+428330,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+428332,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+428332,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+428333,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+428333,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+428334,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+428335,Generic Models,Wood - Stained,0.010185584467500022,,Wood >> NonStructuralWood,computed
+428365,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+428365,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+428365,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+428367,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+428367,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+428368,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+428368,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+428369,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+428370,Generic Models,Wood - Stained,0.010185584467500022,,Wood >> NonStructuralWood,computed
+428401,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+428401,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+428401,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+428403,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+428403,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+428404,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+428404,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+428405,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+428406,Generic Models,Wood - Stained,0.010185584467500022,,Wood >> NonStructuralWood,computed
+428470,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+428470,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+428470,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+428472,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+428472,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+428473,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+428473,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+428474,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+428475,Generic Models,Wood - Stained,0.010185584467500022,,Wood >> NonStructuralWood,computed
+428850,Windows,Glass,0.014279789988751956,34.557091772779735,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+428850,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+428850,Windows,Wood - Stained,0.033331483270120026,,Wood >> NonStructuralWood,computed
+428852,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+428852,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+428853,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+428853,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+428854,Generic Models,Clad - White,0.006922620969177452,,Wood >> NonStructuralWood,computed
+428855,Generic Models,Wood - Stained,0.009079457647500034,,Wood >> NonStructuralWood,computed
+428887,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+428887,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+428925,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+428925,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+429006,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+429006,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+429054,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+429054,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+429294,Windows,Glass,0.014279789988751956,34.557091772779735,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+429294,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+429294,Windows,Wood - Stained,0.033331483270120026,,Wood >> NonStructuralWood,computed
+429296,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+429296,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+429297,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+429297,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+429298,Generic Models,Clad - White,0.006922620969177452,,Wood >> NonStructuralWood,computed
+429299,Generic Models,Wood - Stained,0.009079457647500034,,Wood >> NonStructuralWood,computed
+435922,Windows,Default,0.023041092626451147,,ABSTAIN,not_counted
+440630,Windows,Default,0.021161069403676156,,ABSTAIN,not_counted
+441836,Windows,Default,0.014744043907562076,,ABSTAIN,not_counted
+442440,Windows,Default,0.026823817743527552,,ABSTAIN,not_counted
+443576,Windows,Default,0.014372574997312386,,ABSTAIN,not_counted
+443635,Windows,Default,0.014372574997312386,,ABSTAIN,not_counted
+443941,Windows,Default,0.014372574997312386,,ABSTAIN,not_counted
+443995,Windows,Default,0.014372574997312386,,ABSTAIN,not_counted
+447011,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+447011,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+447170,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+447170,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+447628,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+447628,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+459173,Doors,Glass,0.019629782312938094,47.504073197310184,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+459173,Doors,Aluminum,0.0005926977353550578,1.6062108628122063,Aluminium,computed
+459173,Doors,Cherry,0.10936527611593266,59.49471020706737,Wood >> NonStructuralWood,computed
+459358,Walls,Concrete Masonry Units,0.45306954547200046,1090.6796267898196,CMU,computed
+459358,Walls,Gypsum Wall Board,0.07551159091200005,83.06275000320005,Finishes >> Gypsum,computed
+459489,Walls,Concrete Masonry Units,0.6099920703360011,1468.44106002692,CMU,computed
+459489,Walls,Gypsum Wall Board,0.10166534505600013,111.83187956160013,Finishes >> Gypsum,computed
+459649,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+459649,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+459725,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+459725,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+472914,Walls,Concrete Masonry Units,5.968052094997058,14366.961753856973,CMU,computed
+472914,Walls,Gypsum Wall Board,0.9946753491661758,1094.1428840827934,Finishes >> Gypsum,computed
+472915,Walls,Concrete Masonry Units,8.786294791161684,21151.350426138473,CMU,computed
+472915,Walls,Gypsum Wall Board,1.4643824651936128,1610.8207117129741,Finishes >> Gypsum,computed
+472916,Walls,Concrete Masonry Units,4.3504245058930495,10472.827900011547,CMU,computed
+472916,Walls,Gypsum Wall Board,0.7250707509821747,797.5778260803921,Finishes >> Gypsum,computed
+472917,Walls,Concrete Masonry Units,7.846722781479834,18889.507715447406,CMU,computed
+472917,Walls,Gypsum Wall Board,1.3077871302466388,1438.5658432713028,Finishes >> Gypsum,computed
+472918,Walls,Concrete Masonry Units,1.2760278995520014,3071.796917638516,CMU,computed
+472918,Walls,Gypsum Wall Board,0.2126713165920002,233.9384482512002,Finishes >> Gypsum,computed
+472919,Walls,Concrete Masonry Units,0.9149881055039827,2202.661590040334,CMU,computed
+472919,Walls,Gypsum Wall Board,0.15249801758399703,167.74781934239672,Finishes >> Gypsum,computed
+472920,Walls,Concrete Masonry Units,2.6228479155839985,6314.012526962931,CMU,computed
+472920,Walls,Gypsum Wall Board,0.4371413192639995,480.8554511903995,Finishes >> Gypsum,computed
+472921,Walls,Concrete Masonry Units,0.4822344226260047,1160.8885773750144,CMU,computed
+472921,Walls,Gypsum Wall Board,0.08037240377100076,88.40964414810084,Finishes >> Gypsum,computed
+472922,Walls,Concrete Masonry Units,2.751453593856009,6623.606483525691,CMU,computed
+472922,Walls,Gypsum Wall Board,0.4585755989760012,504.4331588736013,Finishes >> Gypsum,computed
+472923,Walls,Concrete Masonry Units,2.3251891883220113,5597.455184264865,CMU,computed
+472923,Walls,Gypsum Wall Board,0.3875315313870017,426.28468452570183,Finishes >> Gypsum,computed
+472924,Walls,Concrete Masonry Units,0.7091010334079968,1707.0272283871823,CMU,computed
+472924,Walls,Gypsum Wall Board,0.11818350556799942,130.00185612479936,Finishes >> Gypsum,computed
+472925,Walls,Concrete Masonry Units,1.2046458487679828,2899.9580701885125,CMU,computed
+472925,Walls,Gypsum Wall Board,0.20077430812799704,220.85173894079674,Finishes >> Gypsum,computed
+472926,Walls,Concrete Masonry Units,5.0846437661759865,12240.322530340392,CMU,computed
+472926,Walls,Gypsum Wall Board,0.8474406276959973,932.184690465597,Finishes >> Gypsum,computed
+472927,Walls,Concrete Masonry Units,1.4028637749119828,3377.1304069090584,CMU,computed
+472927,Walls,Gypsum Wall Board,0.23381062915199702,257.1916920671967,Finishes >> Gypsum,computed
+472928,Walls,Concrete Masonry Units,2.325189188322007,5597.455184264854,CMU,computed
+472928,Walls,Gypsum Wall Board,0.3875315313870009,426.284684525701,Finishes >> Gypsum,computed
+472929,Walls,Concrete Masonry Units,2.4511367358836176,5900.650191615177,CMU,computed
+472929,Walls,Gypsum Wall Board,0.408522789313936,449.3750682453296,Finishes >> Gypsum,computed
+472930,Walls,Concrete Masonry Units,5.175493648991985,12459.026518003971,CMU,computed
+472930,Walls,Gypsum Wall Board,0.8625822748319971,948.8405023151969,Finishes >> Gypsum,computed
+472931,Walls,Concrete Masonry Units,0.5341486413780202,1285.8622846113851,CMU,computed
+472931,Walls,Gypsum Wall Board,0.08902477356300334,97.92725091930367,Finishes >> Gypsum,computed
+472932,Walls,Concrete Masonry Units,1.2760278995519914,3071.796917638492,CMU,computed
+472932,Walls,Gypsum Wall Board,0.2126713165919985,233.93844825119837,Finishes >> Gypsum,computed
+472933,Walls,Concrete Masonry Units,1.005837988319989,2421.365577703933,CMU,computed
+472933,Walls,Gypsum Wall Board,0.16763966471999817,184.403631191998,Finishes >> Gypsum,computed
+472934,Walls,Concrete Masonry Units,2.622847915584,6314.012526962934,CMU,computed
+472934,Walls,Gypsum Wall Board,0.4371413192639998,480.8554511903998,Finishes >> Gypsum,computed
+472935,Walls,Concrete Masonry Units,2.8423034766720003,6842.310471189254,CMU,computed
+472935,Walls,Gypsum Wall Board,0.4737172461119998,521.0889707231997,Finishes >> Gypsum,computed
+472936,Walls,Concrete Masonry Units,2.325189188322008,5597.455184264858,CMU,computed
+472936,Walls,Gypsum Wall Board,0.3875315313870012,426.2846845257013,Finishes >> Gypsum,computed
+472937,Walls,Concrete Masonry Units,0.7091010334080162,1707.0272283872291,CMU,computed
+472937,Walls,Gypsum Wall Board,0.11818350556800264,130.0018561248029,Finishes >> Gypsum,computed
+472938,Walls,Concrete Masonry Units,1.2046458487679603,2899.958070188459,CMU,computed
+472938,Walls,Gypsum Wall Board,0.20077430812799327,220.8517389407926,Finishes >> Gypsum,computed
+472939,Walls,Concrete Masonry Units,1.4028637749119655,3377.1304069090165,CMU,computed
+472939,Walls,Gypsum Wall Board,0.23381062915199413,257.19169206719357,Finishes >> Gypsum,computed
+472940,Walls,Concrete Masonry Units,2.325189188321999,5597.455184264835,CMU,computed
+472940,Walls,Gypsum Wall Board,0.38753153138699964,426.2846845256996,Finishes >> Gypsum,computed
+472941,Walls,Concrete Masonry Units,2.0278622991060073,4881.696679184038,CMU,computed
+472941,Walls,Gypsum Wall Board,0.337977049851001,371.7747548361011,Finishes >> Gypsum,computed
+472942,Walls,Concrete Masonry Units,2.027862299106002,4881.696679184024,CMU,computed
+472942,Walls,Gypsum Wall Board,0.3379770498510002,371.7747548361002,Finishes >> Gypsum,computed
+472943,Walls,Concrete Masonry Units,0.6000266135783829,1444.4510991791524,CMU,computed
+472943,Walls,Gypsum Wall Board,0.1000044355963971,110.00487915603681,Finishes >> Gypsum,computed
+472944,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+472944,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+472945,Walls,Concrete Masonry Units,0.9202975142399994,2215.4429919168174,CMU,computed
+472945,Walls,Gypsum Wall Board,0.15338291903999984,168.72121094399984,Finishes >> Gypsum,computed
+472946,Walls,Concrete Masonry Units,0.6748848437759999,1624.6581940723336,CMU,computed
+472946,Walls,Gypsum Wall Board,0.11248080729599993,123.72888802559993,Finishes >> Gypsum,computed
+472947,Walls,Concrete Masonry Units,0.9202975142400038,2215.4429919168283,CMU,computed
+472947,Walls,Gypsum Wall Board,0.15338291904000056,168.72121094400063,Finishes >> Gypsum,computed
+472948,Walls,Concrete Masonry Units,0.6748848437759911,1624.6581940723127,CMU,computed
+472948,Walls,Gypsum Wall Board,0.11248080729599846,123.72888802559831,Finishes >> Gypsum,computed
+472949,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+472949,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+472950,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+472950,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+472951,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+472951,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+472952,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+472952,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+472953,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+472953,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+472954,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+472954,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+472955,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+472955,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+472956,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+472956,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+472957,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+472957,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+472958,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+472958,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+472959,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+472959,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+472960,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+472960,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+472961,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+472961,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+472962,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+472962,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+472963,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+472963,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+472964,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+472964,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+472965,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+472965,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+472966,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+472966,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+472967,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+472967,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+472968,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+472968,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+472969,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+472969,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+472972,Floors,"Concrete, Cast-in-Place gray",36.2511048028462,87267.70945483995,Concrete >> ReadyMix,computed
+472972,Floors,Marble 05,6.041850800474365,15708.812081233349,ABSTAIN,declined
+472982,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+472982,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+472982,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+472983,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+472983,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+472984,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+472984,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+472985,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+472986,Generic Models,Wood - Stained,0.010185584467500022,,Wood >> NonStructuralWood,computed
+472987,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+472987,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+472987,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+472988,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+472988,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+472989,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+472989,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+472990,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+472991,Generic Models,Wood - Stained,0.010185584467500022,,Wood >> NonStructuralWood,computed
+472992,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+472992,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+472992,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+472993,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+472993,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+472994,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+472994,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+472995,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+472996,Generic Models,Wood - Stained,0.010185584467500022,,Wood >> NonStructuralWood,computed
+473002,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473002,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+473002,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+473003,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+473003,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+473004,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+473004,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+473005,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+473006,Generic Models,Wood - Stained,0.010185584467500022,,Wood >> NonStructuralWood,computed
+473017,Windows,Glass,0.014279789988751956,34.557091772779735,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473017,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+473017,Windows,Wood - Stained,0.033331483270120026,,Wood >> NonStructuralWood,computed
+473018,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+473018,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+473019,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+473019,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+473020,Generic Models,Clad - White,0.006922620969177452,,Wood >> NonStructuralWood,computed
+473021,Generic Models,Wood - Stained,0.009079457647500034,,Wood >> NonStructuralWood,computed
+473022,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473022,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+473023,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473023,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+473025,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473025,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+473027,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473027,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+473028,Windows,Glass,0.014279789988751956,34.557091772779735,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473028,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+473028,Windows,Wood - Stained,0.033331483270120026,,Wood >> NonStructuralWood,computed
+473029,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+473029,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+473030,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+473030,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+473031,Generic Models,Clad - White,0.006922620969177452,,Wood >> NonStructuralWood,computed
+473032,Generic Models,Wood - Stained,0.009079457647500034,,Wood >> NonStructuralWood,computed
+473038,Windows,Default,0.023041092626451147,,ABSTAIN,not_counted
+473040,Windows,Default,0.021161069403676156,,ABSTAIN,not_counted
+473043,Windows,Default,0.014744043907562076,,ABSTAIN,not_counted
+473044,Windows,Default,0.026823817743527552,,ABSTAIN,not_counted
+473046,Windows,Default,0.014372574997312386,,ABSTAIN,not_counted
+473047,Windows,Default,0.014372574997312386,,ABSTAIN,not_counted
+473048,Windows,Default,0.014372574997312386,,ABSTAIN,not_counted
+473049,Windows,Default,0.014372574997312386,,ABSTAIN,not_counted
+473106,Walls,Concrete Masonry Units,5.968052094997068,14366.961753856996,CMU,computed
+473106,Walls,Gypsum Wall Board,0.9946753491661774,1094.142884082795,Finishes >> Gypsum,computed
+473107,Walls,Concrete Masonry Units,8.786294791161694,21151.3504261385,CMU,computed
+473107,Walls,Gypsum Wall Board,1.4643824651936153,1610.8207117129768,Finishes >> Gypsum,computed
+473108,Walls,Concrete Masonry Units,4.35042450589305,10472.82790001155,CMU,computed
+473108,Walls,Gypsum Wall Board,0.7250707509821749,797.5778260803924,Finishes >> Gypsum,computed
+473109,Walls,Concrete Masonry Units,7.846722781479835,18889.50771544741,CMU,computed
+473109,Walls,Gypsum Wall Board,1.3077871302466388,1438.5658432713028,Finishes >> Gypsum,computed
+473110,Walls,Concrete Masonry Units,1.2760278995520014,3071.796917638516,CMU,computed
+473110,Walls,Gypsum Wall Board,0.2126713165920002,233.9384482512002,Finishes >> Gypsum,computed
+473111,Walls,Concrete Masonry Units,0.9149881055039827,2202.661590040334,CMU,computed
+473111,Walls,Gypsum Wall Board,0.15249801758399703,167.74781934239672,Finishes >> Gypsum,computed
+473112,Walls,Concrete Masonry Units,2.6228479155839985,6314.012526962931,CMU,computed
+473112,Walls,Gypsum Wall Board,0.4371413192639995,480.8554511903995,Finishes >> Gypsum,computed
+473113,Walls,Concrete Masonry Units,0.4822344226260047,1160.8885773750144,CMU,computed
+473113,Walls,Gypsum Wall Board,0.08037240377100076,88.40964414810084,Finishes >> Gypsum,computed
+473114,Walls,Concrete Masonry Units,2.751453593856009,6623.606483525691,CMU,computed
+473114,Walls,Gypsum Wall Board,0.4585755989760012,504.4331588736013,Finishes >> Gypsum,computed
+473115,Walls,Concrete Masonry Units,2.3251891883220113,5597.455184264865,CMU,computed
+473115,Walls,Gypsum Wall Board,0.3875315313870017,426.28468452570183,Finishes >> Gypsum,computed
+473116,Walls,Concrete Masonry Units,0.7091010334079967,1707.027228387182,CMU,computed
+473116,Walls,Gypsum Wall Board,0.11818350556799942,130.00185612479936,Finishes >> Gypsum,computed
+473117,Walls,Concrete Masonry Units,1.2046458487679828,2899.9580701885125,CMU,computed
+473117,Walls,Gypsum Wall Board,0.20077430812799704,220.85173894079674,Finishes >> Gypsum,computed
+473118,Walls,Concrete Masonry Units,5.0846437661759865,12240.322530340392,CMU,computed
+473118,Walls,Gypsum Wall Board,0.8474406276959973,932.184690465597,Finishes >> Gypsum,computed
+473119,Walls,Concrete Masonry Units,1.4028637749119828,3377.1304069090584,CMU,computed
+473119,Walls,Gypsum Wall Board,0.23381062915199702,257.1916920671967,Finishes >> Gypsum,computed
+473120,Walls,Concrete Masonry Units,2.325189188322007,5597.455184264854,CMU,computed
+473120,Walls,Gypsum Wall Board,0.3875315313870009,426.284684525701,Finishes >> Gypsum,computed
+473121,Walls,Concrete Masonry Units,2.4511367358836176,5900.650191615177,CMU,computed
+473121,Walls,Gypsum Wall Board,0.408522789313936,449.3750682453296,Finishes >> Gypsum,computed
+473122,Walls,Concrete Masonry Units,5.175493648991985,12459.026518003971,CMU,computed
+473122,Walls,Gypsum Wall Board,0.8625822748319971,948.8405023151969,Finishes >> Gypsum,computed
+473123,Walls,Concrete Masonry Units,0.5341486413780202,1285.8622846113851,CMU,computed
+473123,Walls,Gypsum Wall Board,0.08902477356300334,97.92725091930367,Finishes >> Gypsum,computed
+473124,Walls,Concrete Masonry Units,1.2760278995519914,3071.796917638492,CMU,computed
+473124,Walls,Gypsum Wall Board,0.2126713165919985,233.93844825119837,Finishes >> Gypsum,computed
+473125,Walls,Concrete Masonry Units,1.005837988319989,2421.365577703933,CMU,computed
+473125,Walls,Gypsum Wall Board,0.16763966471999817,184.403631191998,Finishes >> Gypsum,computed
+473126,Walls,Concrete Masonry Units,2.622847915584,6314.012526962934,CMU,computed
+473126,Walls,Gypsum Wall Board,0.4371413192639998,480.8554511903998,Finishes >> Gypsum,computed
+473127,Walls,Concrete Masonry Units,2.8423034766720003,6842.310471189254,CMU,computed
+473127,Walls,Gypsum Wall Board,0.4737172461119998,521.0889707231997,Finishes >> Gypsum,computed
+473128,Walls,Concrete Masonry Units,2.325189188322008,5597.455184264858,CMU,computed
+473128,Walls,Gypsum Wall Board,0.3875315313870012,426.2846845257013,Finishes >> Gypsum,computed
+473129,Walls,Concrete Masonry Units,0.7091010334080162,1707.0272283872291,CMU,computed
+473129,Walls,Gypsum Wall Board,0.11818350556800264,130.0018561248029,Finishes >> Gypsum,computed
+473130,Walls,Concrete Masonry Units,1.2046458487679603,2899.958070188459,CMU,computed
+473130,Walls,Gypsum Wall Board,0.20077430812799327,220.8517389407926,Finishes >> Gypsum,computed
+473131,Walls,Concrete Masonry Units,1.4028637749119655,3377.1304069090165,CMU,computed
+473131,Walls,Gypsum Wall Board,0.23381062915199413,257.19169206719357,Finishes >> Gypsum,computed
+473132,Walls,Concrete Masonry Units,2.325189188321999,5597.455184264835,CMU,computed
+473132,Walls,Gypsum Wall Board,0.38753153138699964,426.2846845256996,Finishes >> Gypsum,computed
+473133,Walls,Concrete Masonry Units,2.0278622991060073,4881.696679184038,CMU,computed
+473133,Walls,Gypsum Wall Board,0.337977049851001,371.7747548361011,Finishes >> Gypsum,computed
+473134,Walls,Concrete Masonry Units,2.027862299106002,4881.696679184024,CMU,computed
+473134,Walls,Gypsum Wall Board,0.3379770498510002,371.7747548361002,Finishes >> Gypsum,computed
+473135,Walls,Concrete Masonry Units,0.6000266135783835,1444.4510991791537,CMU,computed
+473135,Walls,Gypsum Wall Board,0.1000044355963972,110.00487915603692,Finishes >> Gypsum,computed
+473136,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473136,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473137,Walls,Concrete Masonry Units,0.9202975142399994,2215.4429919168174,CMU,computed
+473137,Walls,Gypsum Wall Board,0.15338291903999984,168.72121094399984,Finishes >> Gypsum,computed
+473138,Walls,Concrete Masonry Units,0.6748848437759999,1624.6581940723336,CMU,computed
+473138,Walls,Gypsum Wall Board,0.11248080729599993,123.72888802559993,Finishes >> Gypsum,computed
+473139,Walls,Concrete Masonry Units,0.9202975142400038,2215.4429919168283,CMU,computed
+473139,Walls,Gypsum Wall Board,0.15338291904000056,168.72121094400063,Finishes >> Gypsum,computed
+473140,Walls,Concrete Masonry Units,0.6748848437759911,1624.6581940723127,CMU,computed
+473140,Walls,Gypsum Wall Board,0.11248080729599846,123.72888802559831,Finishes >> Gypsum,computed
+473141,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473141,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473142,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+473142,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+473143,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+473143,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+473144,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473144,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473145,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473145,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473146,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+473146,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+473147,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473147,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473148,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473148,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473149,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+473149,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+473150,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+473150,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+473151,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473151,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473152,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473152,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473153,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+473153,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+473154,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+473154,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+473155,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473155,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473156,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473156,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473157,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+473157,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+473158,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473158,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473159,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473159,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473160,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+473160,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+473161,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+473161,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+473164,Floors,"Concrete, Cast-in-Place gray",36.25110480284641,87267.70945484047,Concrete >> ReadyMix,computed
+473164,Floors,Marble 05,6.0418508004744025,15708.812081233447,ABSTAIN,declined
+473174,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473174,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+473174,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+473175,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+473175,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+473176,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+473176,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+473177,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+473178,Generic Models,Wood - Stained,0.010185584467500022,,Wood >> NonStructuralWood,computed
+473179,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473179,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+473179,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+473180,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+473180,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+473181,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+473181,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+473182,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+473183,Generic Models,Wood - Stained,0.010185584467500022,,Wood >> NonStructuralWood,computed
+473184,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473184,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+473184,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+473185,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+473185,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+473186,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+473186,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+473187,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+473188,Generic Models,Wood - Stained,0.010185584467500022,,Wood >> NonStructuralWood,computed
+473194,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473194,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+473194,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+473195,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+473195,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+473196,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+473196,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+473197,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+473198,Generic Models,Wood - Stained,0.010185584467500022,,Wood >> NonStructuralWood,computed
+473209,Windows,Glass,0.014279789988751956,34.557091772779735,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473209,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+473209,Windows,Wood - Stained,0.033331483270120026,,Wood >> NonStructuralWood,computed
+473210,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+473210,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+473211,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+473211,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+473212,Generic Models,Clad - White,0.006922620969177452,,Wood >> NonStructuralWood,computed
+473213,Generic Models,Wood - Stained,0.009079457647500034,,Wood >> NonStructuralWood,computed
+473214,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473214,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+473215,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473215,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+473217,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473217,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+473219,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473219,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+473220,Windows,Glass,0.014279789988751956,34.557091772779735,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473220,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+473220,Windows,Wood - Stained,0.033331483270120026,,Wood >> NonStructuralWood,computed
+473221,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+473221,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+473222,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+473222,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+473223,Generic Models,Clad - White,0.006922620969177452,,Wood >> NonStructuralWood,computed
+473224,Generic Models,Wood - Stained,0.009079457647500034,,Wood >> NonStructuralWood,computed
+473230,Windows,Default,0.023041092626451147,,ABSTAIN,not_counted
+473232,Windows,Default,0.021161069403676156,,ABSTAIN,not_counted
+473235,Windows,Default,0.014744043907562076,,ABSTAIN,not_counted
+473236,Windows,Default,0.026823817743527552,,ABSTAIN,not_counted
+473238,Windows,Default,0.014372574997312386,,ABSTAIN,not_counted
+473239,Windows,Default,0.014372574997312386,,ABSTAIN,not_counted
+473240,Windows,Default,0.014372574997312386,,ABSTAIN,not_counted
+473241,Windows,Default,0.014372574997312386,,ABSTAIN,not_counted
+473298,Walls,Concrete Masonry Units,5.968052094997062,14366.961753856982,CMU,computed
+473298,Walls,Gypsum Wall Board,0.9946753491661765,1094.1428840827941,Finishes >> Gypsum,computed
+473299,Walls,Concrete Masonry Units,8.786294791161694,21151.3504261385,CMU,computed
+473299,Walls,Gypsum Wall Board,1.4643824651936153,1610.8207117129768,Finishes >> Gypsum,computed
+473300,Walls,Concrete Masonry Units,4.35042450589305,10472.82790001155,CMU,computed
+473300,Walls,Gypsum Wall Board,0.7250707509821748,797.5778260803922,Finishes >> Gypsum,computed
+473301,Walls,Concrete Masonry Units,7.846722781479835,18889.50771544741,CMU,computed
+473301,Walls,Gypsum Wall Board,1.3077871302466388,1438.5658432713028,Finishes >> Gypsum,computed
+473302,Walls,Concrete Masonry Units,1.2760278995520014,3071.796917638516,CMU,computed
+473302,Walls,Gypsum Wall Board,0.2126713165920002,233.9384482512002,Finishes >> Gypsum,computed
+473303,Walls,Concrete Masonry Units,0.9149881055039827,2202.661590040334,CMU,computed
+473303,Walls,Gypsum Wall Board,0.15249801758399703,167.74781934239672,Finishes >> Gypsum,computed
+473304,Walls,Concrete Masonry Units,2.6228479155839985,6314.012526962931,CMU,computed
+473304,Walls,Gypsum Wall Board,0.4371413192639995,480.8554511903995,Finishes >> Gypsum,computed
+473305,Walls,Concrete Masonry Units,0.4822344226260047,1160.8885773750144,CMU,computed
+473305,Walls,Gypsum Wall Board,0.08037240377100076,88.40964414810084,Finishes >> Gypsum,computed
+473306,Walls,Concrete Masonry Units,2.751453593856009,6623.606483525691,CMU,computed
+473306,Walls,Gypsum Wall Board,0.4585755989760012,504.4331588736013,Finishes >> Gypsum,computed
+473307,Walls,Concrete Masonry Units,2.3251891883220113,5597.455184264865,CMU,computed
+473307,Walls,Gypsum Wall Board,0.3875315313870017,426.28468452570183,Finishes >> Gypsum,computed
+473308,Walls,Concrete Masonry Units,0.7091010334079967,1707.027228387182,CMU,computed
+473308,Walls,Gypsum Wall Board,0.11818350556799942,130.00185612479936,Finishes >> Gypsum,computed
+473309,Walls,Concrete Masonry Units,1.2046458487679828,2899.9580701885125,CMU,computed
+473309,Walls,Gypsum Wall Board,0.20077430812799704,220.85173894079674,Finishes >> Gypsum,computed
+473310,Walls,Concrete Masonry Units,5.0846437661759865,12240.322530340392,CMU,computed
+473310,Walls,Gypsum Wall Board,0.8474406276959973,932.184690465597,Finishes >> Gypsum,computed
+473311,Walls,Concrete Masonry Units,1.4028637749119828,3377.1304069090584,CMU,computed
+473311,Walls,Gypsum Wall Board,0.23381062915199702,257.1916920671967,Finishes >> Gypsum,computed
+473312,Walls,Concrete Masonry Units,2.325189188322007,5597.455184264854,CMU,computed
+473312,Walls,Gypsum Wall Board,0.3875315313870009,426.284684525701,Finishes >> Gypsum,computed
+473313,Walls,Concrete Masonry Units,2.4511367358836176,5900.650191615177,CMU,computed
+473313,Walls,Gypsum Wall Board,0.408522789313936,449.3750682453296,Finishes >> Gypsum,computed
+473314,Walls,Concrete Masonry Units,5.175493648991985,12459.026518003971,CMU,computed
+473314,Walls,Gypsum Wall Board,0.8625822748319971,948.8405023151969,Finishes >> Gypsum,computed
+473315,Walls,Concrete Masonry Units,0.5341486413780202,1285.8622846113851,CMU,computed
+473315,Walls,Gypsum Wall Board,0.08902477356300334,97.92725091930367,Finishes >> Gypsum,computed
+473316,Walls,Concrete Masonry Units,1.2760278995519914,3071.796917638492,CMU,computed
+473316,Walls,Gypsum Wall Board,0.2126713165919985,233.93844825119837,Finishes >> Gypsum,computed
+473317,Walls,Concrete Masonry Units,1.005837988319989,2421.365577703933,CMU,computed
+473317,Walls,Gypsum Wall Board,0.16763966471999817,184.403631191998,Finishes >> Gypsum,computed
+473318,Walls,Concrete Masonry Units,2.622847915584,6314.012526962934,CMU,computed
+473318,Walls,Gypsum Wall Board,0.4371413192639998,480.8554511903998,Finishes >> Gypsum,computed
+473319,Walls,Concrete Masonry Units,2.8423034766720003,6842.310471189254,CMU,computed
+473319,Walls,Gypsum Wall Board,0.4737172461119998,521.0889707231997,Finishes >> Gypsum,computed
+473320,Walls,Concrete Masonry Units,2.325189188322008,5597.455184264858,CMU,computed
+473320,Walls,Gypsum Wall Board,0.3875315313870012,426.2846845257013,Finishes >> Gypsum,computed
+473321,Walls,Concrete Masonry Units,0.7091010334080162,1707.0272283872291,CMU,computed
+473321,Walls,Gypsum Wall Board,0.11818350556800264,130.0018561248029,Finishes >> Gypsum,computed
+473322,Walls,Concrete Masonry Units,1.2046458487679603,2899.958070188459,CMU,computed
+473322,Walls,Gypsum Wall Board,0.20077430812799327,220.8517389407926,Finishes >> Gypsum,computed
+473323,Walls,Concrete Masonry Units,1.4028637749119655,3377.1304069090165,CMU,computed
+473323,Walls,Gypsum Wall Board,0.23381062915199413,257.19169206719357,Finishes >> Gypsum,computed
+473324,Walls,Concrete Masonry Units,2.325189188321999,5597.455184264835,CMU,computed
+473324,Walls,Gypsum Wall Board,0.38753153138699964,426.2846845256996,Finishes >> Gypsum,computed
+473325,Walls,Concrete Masonry Units,2.0278622991060073,4881.696679184038,CMU,computed
+473325,Walls,Gypsum Wall Board,0.337977049851001,371.7747548361011,Finishes >> Gypsum,computed
+473326,Walls,Concrete Masonry Units,2.027862299106002,4881.696679184024,CMU,computed
+473326,Walls,Gypsum Wall Board,0.3379770498510002,371.7747548361002,Finishes >> Gypsum,computed
+473327,Walls,Concrete Masonry Units,0.6000266135783835,1444.4510991791537,CMU,computed
+473327,Walls,Gypsum Wall Board,0.1000044355963972,110.00487915603692,Finishes >> Gypsum,computed
+473328,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473328,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473329,Walls,Concrete Masonry Units,0.9202975142399994,2215.4429919168174,CMU,computed
+473329,Walls,Gypsum Wall Board,0.15338291903999984,168.72121094399984,Finishes >> Gypsum,computed
+473330,Walls,Concrete Masonry Units,0.6748848437759999,1624.6581940723336,CMU,computed
+473330,Walls,Gypsum Wall Board,0.11248080729599993,123.72888802559993,Finishes >> Gypsum,computed
+473331,Walls,Concrete Masonry Units,0.9202975142400038,2215.4429919168283,CMU,computed
+473331,Walls,Gypsum Wall Board,0.15338291904000056,168.72121094400063,Finishes >> Gypsum,computed
+473332,Walls,Concrete Masonry Units,0.6748848437759911,1624.6581940723127,CMU,computed
+473332,Walls,Gypsum Wall Board,0.11248080729599846,123.72888802559831,Finishes >> Gypsum,computed
+473333,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473333,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473334,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+473334,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+473335,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+473335,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+473336,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473336,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473337,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473337,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473338,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+473338,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+473339,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473339,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473340,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473340,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473341,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+473341,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+473342,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+473342,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+473343,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473343,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473344,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473344,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473345,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+473345,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+473346,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+473346,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+473347,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473347,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473348,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473348,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473349,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+473349,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+473350,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473350,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473351,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+473351,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+473352,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+473352,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+473353,Doors,Door - Frame,0.020057766335999434,,ABSTAIN,not_counted
+473353,Doors,Door - Panel,0.08259080255999995,,Wood >> NonStructuralWood,computed
+473356,Floors,"Concrete, Cast-in-Place gray",36.25110480284644,87267.70945484053,Concrete >> ReadyMix,computed
+473356,Floors,Marble 05,6.041850800474407,15708.812081233458,ABSTAIN,declined
+473366,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473366,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+473366,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+473367,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+473367,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+473368,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+473368,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+473369,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+473370,Generic Models,Wood - Stained,0.010185584467500022,,Wood >> NonStructuralWood,computed
+473371,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473371,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+473371,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+473372,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+473372,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+473373,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+473373,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+473374,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+473375,Generic Models,Wood - Stained,0.010185584467500022,,Wood >> NonStructuralWood,computed
+473376,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473376,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+473376,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+473377,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+473377,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+473378,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+473378,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+473379,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+473380,Generic Models,Wood - Stained,0.010185584467500022,,Wood >> NonStructuralWood,computed
+473386,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473386,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+473386,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+473387,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+473387,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+473388,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+473388,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+473389,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+473390,Generic Models,Wood - Stained,0.010185584467500022,,Wood >> NonStructuralWood,computed
+473401,Windows,Glass,0.014279789988751956,34.557091772779735,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473401,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+473401,Windows,Wood - Stained,0.033331483270120026,,Wood >> NonStructuralWood,computed
+473402,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+473402,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+473403,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+473403,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+473404,Generic Models,Clad - White,0.006922620969177452,,Wood >> NonStructuralWood,computed
+473405,Generic Models,Wood - Stained,0.009079457647500034,,Wood >> NonStructuralWood,computed
+473406,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473406,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+473407,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473407,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+473409,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473409,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+473411,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473411,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+473412,Windows,Glass,0.014279789988751956,34.557091772779735,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+473412,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+473412,Windows,Wood - Stained,0.033331483270120026,,Wood >> NonStructuralWood,computed
+473413,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+473413,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+473414,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+473414,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+473415,Generic Models,Clad - White,0.006922620969177452,,Wood >> NonStructuralWood,computed
+473416,Generic Models,Wood - Stained,0.009079457647500034,,Wood >> NonStructuralWood,computed
+473422,Windows,Default,0.023041092626451147,,ABSTAIN,not_counted
+473424,Windows,Default,0.021161069403676156,,ABSTAIN,not_counted
+473427,Windows,Default,0.014744043907562076,,ABSTAIN,not_counted
+473428,Windows,Default,0.026823817743527552,,ABSTAIN,not_counted
+473430,Windows,Default,0.014372574997312386,,ABSTAIN,not_counted
+473431,Windows,Default,0.014372574997312386,,ABSTAIN,not_counted
+473432,Windows,Default,0.014372574997312386,,ABSTAIN,not_counted
+473433,Windows,Default,0.014372574997312386,,ABSTAIN,not_counted
+474273,Roofs,"Concrete, Cast-in-Place gray",38.0090216021579,91499.5631686079,Concrete >> ReadyMix,computed
+474273,Roofs,Marble 05,6.334836933692983,16470.576027601754,ABSTAIN,declined
+474723,Walls,Concrete Masonry Units,2.1048855966719957,5067.115766127688,CMU,computed
+474723,Walls,Gypsum Wall Board,0.35081426611199906,385.895692723199,Finishes >> Gypsum,computed
+474868,Walls,Concrete Masonry Units,1.4771954972160264,3556.070033179368,CMU,computed
+474868,Walls,Gypsum Wall Board,0.2461992495360044,270.81917448960485,Finishes >> Gypsum,computed
+474941,Walls,Concrete Masonry Units,2.0388129546239973,4908.058320554177,CMU,computed
+474941,Walls,Gypsum Wall Board,0.33980215910399947,373.7823750143994,Finishes >> Gypsum,computed
+474972,Doors,Door - Frame,0.02064770063999943,,ABSTAIN,not_counted
+474972,Doors,Door - Panel,0.09910896307199997,,Wood >> NonStructuralWood,computed
+475216,Walls,Concrete Masonry Units,1.7084497443839979,4112.771092686603,CMU,computed
+475216,Walls,Gypsum Wall Board,0.28474162406399944,313.2157864703994,Finishes >> Gypsum,computed
+475534,Roofs,"Concrete, Cast-in-Place gray",4.275548868239998,10292.578899946882,Concrete >> ReadyMix,computed
+475534,Roofs,Marble 05,0.7125914780399994,1852.7378429039986,ABSTAIN,declined
+475737,Walls,Concrete Masonry Units,0.6560069460479999,1579.213209622758,CMU,computed
+475737,Walls,Gypsum Wall Board,0.10933449100799998,120.26794010879998,Finishes >> Gypsum,computed
+476152,Walls,Concrete Masonry Units,1.014687002880002,2442.6679141647023,CMU,computed
+476152,Walls,Gypsum Wall Board,0.1691145004800003,186.02595052800032,Finishes >> Gypsum,computed
+476327,Walls,Concrete Masonry Units,0.6135316761599938,1476.9619946111977,CMU,computed
+476327,Walls,Gypsum Wall Board,0.10225527935999891,112.4808072959988,Finishes >> Gypsum,computed
+476403,Walls,Concrete Masonry Units,3.91716377856001,9429.834273286999,CMU,computed
+476403,Walls,Gypsum Wall Board,0.6528606297600015,718.1466927360016,Finishes >> Gypsum,computed
+476461,Walls,Concrete Masonry Units,0.6135316761599979,1476.9619946112077,CMU,computed
+476461,Walls,Gypsum Wall Board,0.10225527935999959,112.48080729599955,Finishes >> Gypsum,computed
+476905,Walls,Concrete Masonry Units,0.6135316761599937,1476.9619946111975,CMU,computed
+476905,Walls,Gypsum Wall Board,0.1022552793599989,112.48080729599879,Finishes >> Gypsum,computed
+477148,Walls,Concrete Masonry Units,0.6229706250239959,1499.6844868359908,CMU,computed
+477148,Walls,Gypsum Wall Board,0.1038284375039993,114.21128125439922,Finishes >> Gypsum,computed
+477216,Roofs,"Concrete, Cast-in-Place gray",3.0340321254720077,7303.861094505275,Concrete >> ReadyMix,computed
+477216,Roofs,Marble 05,0.5056720209120013,1314.7472543712033,ABSTAIN,declined
+477267,Roofs,"Concrete, Cast-in-Place gray",3.003847153583938,7231.196457911255,Concrete >> ReadyMix,computed
+477267,Roofs,Marble 05,0.5006411922639896,1301.667099886373,ABSTAIN,declined
+477460,Walls,Concrete Masonry Units,2.614588835328011,6294.130346266272,CMU,computed
+477460,Walls,Gypsum Wall Board,0.43576480588800165,479.3412864768018,Finishes >> Gypsum,computed
+477593,Walls,Concrete Masonry Units,1.9485452482807506,4690.755813136561,CMU,computed
+477593,Walls,Gypsum Wall Board,0.3247575413801249,357.2332955181374,Finishes >> Gypsum,computed
+477726,Walls,Concrete Masonry Units,0.41185762256314246,991.4696817675893,CMU,computed
+477726,Walls,Gypsum Wall Board,0.06864293709385705,75.50723080324275,Finishes >> Gypsum,computed
+480861,Floors,Pavement 01,59.9176602279639,143802.38454711335,Asphalt,computed
+486348,Ceilings,Default,0.4151191536309915,,ABSTAIN,not_counted
+486348,Ceilings,Acoustic Ceiling Tile 24 x 48,0.15966121293499677,46.30175175114906,Finishes >> CeilingPanel >> AcousticalCeilings,computed
+486622,Doors,Metal - Stainless,0.009457755359394703,75,Steel,computed
+486622,Doors,Chrome Plating,0.00029069498382748745,2.034864886792412,Negligible,declined
+486622,Doors,Push Button,5.444511367934255e-05,,Negligible,declined
+486626,Doors,Metal - Stainless,0.009457755359394703,75,Steel,computed
+486626,Doors,Chrome Plating,0.00029069498382748745,2.034864886792412,Negligible,declined
+486626,Doors,Push Button,5.444511367934255e-05,,Negligible,declined
+486630,Doors,Metal - Stainless,0.009457755359394703,75,Steel,computed
+486630,Doors,Chrome Plating,0.00029069498382748745,2.034864886792412,Negligible,declined
+486630,Doors,Push Button,5.444511367934255e-05,,Negligible,declined
+511974,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+511974,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+511974,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+511975,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+511975,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+511976,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+511976,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+511977,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+511978,Generic Models,Wood - Stained,0.01018558446750003,,Wood >> NonStructuralWood,computed
+511979,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+511979,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+511979,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+511980,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+511980,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+511981,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+511981,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+511982,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+511983,Generic Models,Wood - Stained,0.01018558446750003,,Wood >> NonStructuralWood,computed
+511984,Windows,Glass,0.014279789988751956,34.557091772779735,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+511984,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+511984,Windows,Wood - Stained,0.033331483270120026,,Wood >> NonStructuralWood,computed
+511985,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+511985,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+511986,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+511986,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+511987,Generic Models,Clad - White,0.006922620969177452,,Wood >> NonStructuralWood,computed
+511988,Generic Models,Wood - Stained,0.009079457647500027,,Wood >> NonStructuralWood,computed
+511989,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+511989,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+511990,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+511990,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+511991,Windows,Glass,0.014279789988751956,34.557091772779735,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+511991,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+511991,Windows,Wood - Stained,0.033331483270120026,,Wood >> NonStructuralWood,computed
+511992,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+511992,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+511993,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+511993,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+511994,Generic Models,Clad - White,0.006922620969177452,,Wood >> NonStructuralWood,computed
+511995,Generic Models,Wood - Stained,0.009079457647500027,,Wood >> NonStructuralWood,computed
+511996,Windows,Default,0.021161069403676156,,ABSTAIN,not_counted
+511997,Windows,Default,0.02682381774352757,,ABSTAIN,not_counted
+512630,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+512630,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+512630,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+512631,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+512631,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+512632,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+512632,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+512633,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+512634,Generic Models,Wood - Stained,0.01018558446750003,,Wood >> NonStructuralWood,computed
+512635,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+512635,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+512635,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+512636,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+512636,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+512637,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+512637,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+512638,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+512639,Generic Models,Wood - Stained,0.01018558446750003,,Wood >> NonStructuralWood,computed
+512640,Windows,Glass,0.014279789988751956,34.557091772779735,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+512640,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+512640,Windows,Wood - Stained,0.033331483270120026,,Wood >> NonStructuralWood,computed
+512641,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+512641,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+512642,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+512642,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+512643,Generic Models,Clad - White,0.006922620969177452,,Wood >> NonStructuralWood,computed
+512644,Generic Models,Wood - Stained,0.009079457647500027,,Wood >> NonStructuralWood,computed
+512645,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+512645,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+512646,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+512646,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+512647,Windows,Glass,0.014279789988751956,34.557091772779735,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+512647,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+512647,Windows,Wood - Stained,0.033331483270120026,,Wood >> NonStructuralWood,computed
+512648,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+512648,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+512649,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+512649,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+512650,Generic Models,Clad - White,0.006922620969177452,,Wood >> NonStructuralWood,computed
+512651,Generic Models,Wood - Stained,0.009079457647500027,,Wood >> NonStructuralWood,computed
+512652,Windows,Default,0.021161069403676156,,ABSTAIN,not_counted
+512653,Windows,Default,0.02682381774352757,,ABSTAIN,not_counted
+512670,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+512670,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+512670,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+512671,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+512671,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+512672,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+512672,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+512673,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+512674,Generic Models,Wood - Stained,0.01018558446750003,,Wood >> NonStructuralWood,computed
+512675,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+512675,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+512675,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+512676,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+512676,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+512677,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+512677,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+512678,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+512679,Generic Models,Wood - Stained,0.01018558446750003,,Wood >> NonStructuralWood,computed
+512680,Windows,Glass,0.014279789988751956,34.557091772779735,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+512680,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+512680,Windows,Wood - Stained,0.033331483270120026,,Wood >> NonStructuralWood,computed
+512681,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+512681,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+512682,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+512682,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+512683,Generic Models,Clad - White,0.006922620969177452,,Wood >> NonStructuralWood,computed
+512684,Generic Models,Wood - Stained,0.009079457647500027,,Wood >> NonStructuralWood,computed
+512685,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+512685,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+512686,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+512686,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+512687,Windows,Glass,0.014279789988751956,34.557091772779735,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+512687,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+512687,Windows,Wood - Stained,0.033331483270120026,,Wood >> NonStructuralWood,computed
+512688,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+512688,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+512689,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+512689,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+512690,Generic Models,Clad - White,0.006922620969177452,,Wood >> NonStructuralWood,computed
+512691,Generic Models,Wood - Stained,0.009079457647500027,,Wood >> NonStructuralWood,computed
+512692,Windows,Default,0.021161069403676156,,ABSTAIN,not_counted
+512693,Windows,Default,0.02682381774352757,,ABSTAIN,not_counted
+512710,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+512710,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+512710,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+512711,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+512711,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+512712,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+512712,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+512713,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+512714,Generic Models,Wood - Stained,0.01018558446750003,,Wood >> NonStructuralWood,computed
+512715,Windows,Glass,0.018433910712752504,44.61006392486106,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+512715,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+512715,Windows,Wood - Stained,0.03725140531961036,,Wood >> NonStructuralWood,computed
+512716,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+512716,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+512717,Generic Models,Clad - White,0.00028011637524985963,,Wood >> NonStructuralWood,computed
+512717,Generic Models,Wood - Stained,0.00028011637524993026,,Wood >> NonStructuralWood,computed
+512718,Generic Models,Clad - White,0.007892315834712591,,Wood >> NonStructuralWood,computed
+512719,Generic Models,Wood - Stained,0.01018558446750003,,Wood >> NonStructuralWood,computed
+512720,Windows,Glass,0.014279789988751956,34.557091772779735,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+512720,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+512720,Windows,Wood - Stained,0.033331483270120026,,Wood >> NonStructuralWood,computed
+512721,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+512721,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+512722,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+512722,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+512723,Generic Models,Clad - White,0.006922620969177452,,Wood >> NonStructuralWood,computed
+512724,Generic Models,Wood - Stained,0.009079457647500027,,Wood >> NonStructuralWood,computed
+512725,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+512725,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+512726,Windows,Glass,0.002957865052000005,7.158033425840013,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+512726,Windows,Sash,0.015411009500499616,,Wood >> NonStructuralWood,computed
+512727,Windows,Glass,0.014279789988751956,34.557091772779735,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,computed
+512727,Windows,Clad - White,0,,Wood >> NonStructuralWood,no_quantity
+512727,Windows,Wood - Stained,0.033331483270120026,,Wood >> NonStructuralWood,computed
+512728,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+512728,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+512729,Generic Models,Clad - White,0.00025553577924987197,,Wood >> NonStructuralWood,computed
+512729,Generic Models,Wood - Stained,0.0002555357792499382,,Wood >> NonStructuralWood,computed
+512730,Generic Models,Clad - White,0.006922620969177452,,Wood >> NonStructuralWood,computed
+512731,Generic Models,Wood - Stained,0.009079457647500027,,Wood >> NonStructuralWood,computed
+512732,Windows,Default,0.021161069403676156,,ABSTAIN,not_counted
+512733,Windows,Default,0.02682381774352757,,ABSTAIN,not_counted

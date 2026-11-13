@@ -1,0 +1,20 @@
+﻿revit_material_name,in_scope,exclusion_reason,ec3_category,total_volume_m3,total_mass_kg,density_kg_m3,pct_of_model_volume
+Concrete Masonry Units,yes,,CMU,425.17889821525716,1023538.1447702755,2407.3117199999997,47.34538292193182
+"Concrete, Cast-in-Place gray",yes,,Concrete >> ReadyMix,287.7108023861433,692609.5865547669,2407.31172,32.037756734700075
+Gypsum Wall Board,yes,,Finishes >> Gypsum,70.25796735182287,77283.76408700517,1100.0000000000002,7.823507661249388
+Pavement 01,yes,"DECISION: Revit template default; asphalt vs concrete paving not determinable from the model, and no density supplied",Asphalt,59.9176602279639,143802.38454711335,2400.0,6.672072812613913
+Marble 05,no,"DECISION: Revit template default - Floor 6"" carries Marble as BOTH Finish1 and Finish2 (marble on a ceiling); EC3 has no dimension-stone category",ABSTAIN,39.60776960191455,102980.20096497782,2600.0,4.410484683877484
+Door - Panel,yes,,Wood >> NonStructuralWood,8.50685266368001,,,0.947272309404402
+"Steel, Paint Finish, Ivory, Matte",yes,"DECISION: quantity defect - all 5.414 m3 sits on one 14ft overhead rolling door, implying 42.5 t of steel (~100x plausible)",Steel,0.15288480498014914,1200.0,7849.04687,0.01702433884916231
+Door - Frame,no,TECHNICAL: adjudicated ABSTAIN - no defensible EC3 category,ABSTAIN,1.8948689844479492,,,0.21100129388397043
+Wood - Stained,yes,,Wood >> NonStructuralWood,1.8386855405205658,,,0.2047450410977182
+Default,no,DECISION: Revit placeholder material,ABSTAIN,1.1800999969016723,,,0.13140888805632478
+Metal - Stainless,yes,"TECHNICAL: NOT CONVERTIBLE - unit '1 t' needs a mass, none available",Steel,0.04728877679697352,375.0,7930.0,0.005265795773874402
+Glass,yes,,Openings >> Glazing >> GlassPanes >> FlatGlassPanes,0.7644669055390294,1850.0099114044517,2420.000000000001,0.08512646917760615
+Sash,yes,,Wood >> NonStructuralWood,0.3852752375124904,,,0.04290194957213548
+Clad - White,yes,,Wood >> NonStructuralWood,0.3218002464879305,,,0.035833753646517155
+Acoustic Ceiling Tile 24 x 48,yes,,Finishes >> CeilingPanel >> AcousticalCeilings,0.15966121293499677,46.30175175114906,290.0,0.017778919170067742
+Cherry,yes,,Wood >> NonStructuralWood,0.10936527611593266,59.49471020706737,544.0,0.012178264014998642
+Chrome Plating,no,"TECHNICAL: NOT CONVERTIBLE - unit '1 kg' needs a mass, none available",Negligible,0.0014534749191374373,10.174324433962061,7000.0,0.00016185028679185868
+Aluminum,yes,,Aluminium,0.0005926977353550578,1.6062108628122063,2709.9999999999995,6.599928019743869e-05
+Push Button,no,"TECHNICAL: NOT CONVERTIBLE - unit '1 kg' needs a mass, none available",Negligible,0.00027222556839671274,,,3.0313413555998558e-05

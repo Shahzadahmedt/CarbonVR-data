@@ -1,0 +1,11 @@
+query_id,category,question,select_first,expected,answer,value_kgco2e,substitute_kgco2e,declines_expected,elements_lit,element_ids
+D01,C1,How much carbon is in this roof?,M3 Roof 508821,figure,"3,507,496.8 kgCO2e",3507496.8,,,1,508821
+D02,C1,What's the embodied carbon of this beam?,UB305x165x40 689283,figure,775.9 kgCO2e,775.9,,,1,689283
+D03,C3,How much carbon is in all the beams?,not used,figure,"45,501.7 kgCO2e",45501.7,,,31,31 elements (see the scorer)
+D04,C3,What's the carbon of all the aluminium in this building?,not used,figure,"3,507,496.8 kgCO2e",3507496.8,,,1,508821
+D05,C3,How much carbon is in the asphalt?,not used,figure,"54,196.1 kgCO2e",54196.1,,,3,467285 476314 703181
+D09,C6,What if this roof were cross-laminated timber instead?,M3 Roof 508821,figure,"now 3,507,496.8 kgCO2e -> cross-laminated timber 28,405.6 kgCO2e (-99.2%)",3507496.8,cross-laminated timber 28405.6,,1,508821
+D10,C7,How much carbon is in the elevator?,not used,refusal,Cannot answer: the model has no lift,,,,0,
+D11,C3,How much carbon is in the stainless steel?,not used,figure,"141,587.6 kgCO2e",141587.6,,,35,35 elements (see the scorer)
+D12,C5,And just the beams?,nothing (right after D11),figure,"39,386.8 kgCO2e",39386.8,,,27,686732 686846 687344 687501 687608 687673 687774 687925 688007 688085 688158 688249 688313 688426 688473 688540 688638 688753 688815 688907 688982 689052 689125 689214 689283 689349 689414
+D13,C4,Which beam carries the most embodied carbon?,not used,figure,"687774: 5,881.3 kgCO2e",5881.3,,,1,687774
