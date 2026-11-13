@@ -42,8 +42,6 @@ were computed at freezing for the suggested selection, so they can differ from t
   therefore contains no factor values, percentiles, masses per declared unit or API responses, only the names of
   the EC3 categories. Registered EC3 users can retrieve the category statistics through the EC3 API
   (https://buildingtransparency.org/ec3).
-- **API access.** The system calls the OpenAI, Groq and EC3 APIs with the authors' credentials. No keys or online
-  services are provided.
 - **Models and raw logs.** The BIM models, their exports and the raw session logs are not included. The session
   logs contain EC3 values.
 
