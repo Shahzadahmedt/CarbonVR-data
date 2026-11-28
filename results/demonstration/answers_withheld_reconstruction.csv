@@ -1,0 +1,38 @@
+record,item,field,carbon_readiness_export,rebuilt_without_answers
+material,"141537 Metal - Stainless Steel,Polished",densityKgPerM3,7930,
+material,"141537 Metal - Stainless Steel,Polished",densitySource,Entered,
+material,376459 Aluminum-Bison-White,densityKgPerM3,2709.9999999999995,
+material,376459 Aluminum-Bison-White,densitySource,SameAs,
+material,376459 Aluminum-Bison-White,identity,SameAs Aluminium,
+material,377182 Metal - Stainless Steel,densityKgPerM3,7930,
+material,377182 Metal - Stainless Steel,densitySource,Entered,
+material,576435 Aluminium_ALUPROF_RAL7016_AnthraciteGrey,densityKgPerM3,2700,
+material,576435 Aluminium_ALUPROF_RAL7016_AnthraciteGrey,densitySource,Entered,
+material,576436 Chrome_ALUPROF_Grey,densityKgPerM3,7190,
+material,576436 Chrome_ALUPROF_Grey,densitySource,Entered,
+material,669694 StainlessSteel_ALUPROF_Grey,densityKgPerM3,7930,
+material,669694 StainlessSteel_ALUPROF_Grey,densitySource,Entered,
+material,669701 Aluminium_ALUPROF_ADEC-O205_WalnutVein,densityKgPerM3,2700,
+material,669701 Aluminium_ALUPROF_ADEC-O205_WalnutVein,densitySource,Entered,
+material use,Aluminium_ALUPROF_ADEC-O205_WalnutVein,status and mass,"Unanswered, mass from the answered density","Unanswered, no mass (3 uses, 0.195 m3)"
+material use,Aluminium_ALUPROF_RAL7016_AnthraciteGrey,status and mass,"Unanswered, mass from the answered density","Unanswered, no mass (9 uses, 0.448 m3)"
+material use,Aluminum-Bison-White,status and mass,"Ready, mass from the answered density","Unanswered, no mass (1 use, 258.830 m3)"
+material use,Chrome_ALUPROF_Grey,status and mass,"Unanswered, mass from the answered density","Unanswered, no mass (10 uses, 0.021 m3)"
+material use,Metal - Stainless Steel,status and mass,"Unanswered, mass from the answered density","Unanswered, no mass (3 uses, 0.014 m3)"
+material use,"Metal - Stainless Steel,Polished",status and mass,"Ready, mass from the answered density","Unanswered, no mass (27 uses, 2.482 m3)"
+material use,StainlessSteel_ALUPROF_Grey,status and mass,"Ready, mass from the answered density","Unanswered, no mass (3 uses, 0.000 m3)"
+readiness,model,readyShare,0.9886,0.8712
+readiness,model,readyVolumeM3,2199.984,1938.6718
+readiness,model,unansweredVolumeM3,1.0144,262.3266
+readiness,model,meetsCutOff,True,False
+readiness,model,elementsReady,162,134
+question,density|material:141537,"state, answers","Ready, 1 answer(s)","Open, 0 answer(s)"
+question,density|material:377182,"state, answers","Open, 1 answer(s)","Open, 0 answer(s)"
+question,density|material:576435,"state, answers","Open, 1 answer(s)","Open, 0 answer(s)"
+question,density|material:576436,"state, answers","Open, 1 answer(s)","Open, 0 answer(s)"
+question,density|material:669694,"state, answers","Ready, 1 answer(s)","Open, 0 answer(s)"
+question,density|material:669701,"state, answers","Open, 1 answer(s)","Open, 0 answer(s)"
+question,identity|material:376459,"state, answers","Ready, 1 answer(s)","Open, 0 answer(s)"
+check,unchanged fields,compared / differing,"materials 394/15, elements 3552/0, uses 2376/87",all differences are listed above
+check,round trip,export code with the stored answers,original export,identical to the original apart from the export time
+check,metadata,"generatorVersion, exportedUtc","CarbonReadiness 0.1.2, 2026-10-25","CarbonReadiness 0.1.2 export code, rebuilt with the stored answers withheld, 2026-11-28"

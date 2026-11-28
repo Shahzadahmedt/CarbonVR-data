@@ -1,0 +1,489 @@
+@prefix cr: <https://github.com/Shahzadahmedt/CarbonVR-data/ontology/carbon-readiness#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://github.com/Shahzadahmedt/CarbonVR-data/ontology/carbon-readiness>
+    rdf:type owl:Ontology ;
+    rdfs:label "Carbon readiness ontology"@en ;
+    rdfs:comment "What embodied carbon calculation and material substitution need from a BIM model, and the ordered rules that decide whether a model holds it. Part A reuses the IFC meaning of the data Revit already holds; Part B forms material uses from these data, checks each against five rules and measures how much of the model is ready. Carbon categories lie outside the ontology, so the check works with any carbon database."@en ;
+    owl:versionInfo "1.0, 28 November 2026, matching the Carbon Readiness plug-in 0.1.2"@en ;
+    cr:valueLookupOrder "instance, type, family, category"@en .
+
+cr:ifcCounterpart
+    rdf:type owl:AnnotationProperty ;
+    rdfs:label "IFC counterpart"@en ;
+    rdfs:comment "The IFC entity, attribute or property that carries the same information (IFC 4.3, ISO 16739-1:2024)."@en .
+
+cr:valueLookupOrder
+    rdf:type owl:AnnotationProperty ;
+    rdfs:label "value lookup order"@en ;
+    rdfs:comment "Where a value is looked for when the instance holds none."@en .
+
+cr:part
+    rdf:type owl:AnnotationProperty ;
+    rdfs:label "ontology part"@en ;
+    rdfs:comment "Part A (data Revit already holds) or Part B (readiness, new)."@en .
+
+cr:ruleOrder
+    rdf:type owl:AnnotationProperty ;
+    rdfs:label "rule order"@en ;
+    rdfs:comment "Position of the rule in the fixed checking order."@en .
+
+cr:requirement
+    rdf:type owl:AnnotationProperty ;
+    rdfs:label "requirement"@en ;
+    rdfs:comment "What the material use must satisfy to pass the rule."@en .
+
+cr:test
+    rdf:type owl:AnnotationProperty ;
+    rdfs:label "test"@en ;
+    rdfs:comment "How the rule is evaluated on the exported data."@en .
+
+cr:question
+    rdf:type owl:AnnotationProperty ;
+    rdfs:label "question"@en ;
+    rdfs:comment "The fixed wording of the question asked when the rule fails."@en .
+
+cr:answerOption
+    rdf:type owl:AnnotationProperty ;
+    rdfs:label "answer option"@en ;
+    rdfs:comment "A fixed option offered with the question."@en .
+
+cr:askedAt
+    rdf:type owl:AnnotationProperty ;
+    rdfs:label "asked at"@en ;
+    rdfs:comment "The level at which one answer covers all uses concerned."@en .
+
+cr:formula
+    rdf:type owl:AnnotationProperty ;
+    rdfs:label "formula"@en ;
+    rdfs:comment "The definition in the notation of the paper."@en .
+
+cr:threshold
+    rdf:type owl:AnnotationProperty ;
+    rdfs:label "threshold"@en ;
+    rdfs:comment "A fixed numeric limit of the rule or measure."@en .
+
+cr:paperReference
+    rdf:type owl:AnnotationProperty ;
+    rdfs:label "paper reference"@en ;
+    rdfs:comment "Where the paper defines the term."@en .
+
+cr:Building
+    rdf:type owl:Class ;
+    rdfs:label "building"@en ;
+    rdfs:comment "The project being modelled."@en ;
+    cr:ifcCounterpart "IfcBuilding"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:Level
+    rdf:type owl:Class ;
+    rdfs:label "level"@en ;
+    rdfs:comment "A storey on which elements start."@en ;
+    cr:ifcCounterpart "IfcBuildingStorey"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:Category
+    rdf:type owl:Class ;
+    rdfs:label "category"@en ;
+    rdfs:comment "Revit's element category, e.g. Walls, Floors or Doors."@en ;
+    cr:ifcCounterpart "the IFC entity class of the element, e.g. IfcWall or IfcSlab"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:Family
+    rdf:type owl:Class ;
+    rdfs:label "family"@en ;
+    rdfs:comment "Revit's family, e.g. Basic Wall or a door family."@en ;
+    cr:ifcCounterpart "no entity of its own; Revit exports family and type merged into one IfcTypeObject"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:Type
+    rdf:type owl:Class ;
+    rdfs:label "type"@en ;
+    rdfs:comment "Revit's type, e.g. a block wall, with its layers."@en ;
+    cr:ifcCounterpart "IfcTypeObject (e.g. IfcWallType), with its layers as IfcMaterialLayerSet"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:Instance
+    rdf:type owl:Class ;
+    rdfs:label "instance"@en ;
+    rdfs:comment "One element of the model, identified by its IFC GlobalId."@en ;
+    cr:ifcCounterpart "IfcElement, contained in its IfcBuildingStorey"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:Material
+    rdf:type owl:Class ;
+    rdfs:label "material"@en ;
+    rdfs:comment "A Revit material with its name, class and density."@en ;
+    cr:ifcCounterpart "IfcMaterial"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:Layer
+    rdf:type owl:Class ;
+    rdfs:label "layer"@en ;
+    rdfs:comment "One layer of a layered type, with its material, thickness and function."@en ;
+    cr:ifcCounterpart "IfcMaterialLayer"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:onLevel
+    rdf:type owl:ObjectProperty ;
+    rdfs:domain cr:Instance ;
+    rdfs:range cr:Level ;
+    rdfs:label "on level"@en ;
+    cr:ifcCounterpart "IfcRelContainedInSpatialStructure"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:inCategory
+    rdf:type owl:ObjectProperty ;
+    rdfs:domain cr:Instance ;
+    rdfs:range cr:Category ;
+    rdfs:label "in category"@en ;
+    cr:ifcCounterpart "the entity class of the IfcElement"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:ofType
+    rdf:type owl:ObjectProperty ;
+    rdfs:domain cr:Instance ;
+    rdfs:range cr:Type ;
+    rdfs:label "of type"@en ;
+    cr:ifcCounterpart "IfcRelDefinesByType"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:ofFamily
+    rdf:type owl:ObjectProperty ;
+    rdfs:domain cr:Type ;
+    rdfs:range cr:Family ;
+    rdfs:label "of family"@en ;
+    cr:ifcCounterpart "none (merged into the IfcTypeObject)"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:hasLayer
+    rdf:type owl:ObjectProperty ;
+    rdfs:domain cr:Type ;
+    rdfs:range cr:Layer ;
+    rdfs:label "has layer"@en ;
+    cr:ifcCounterpart "IfcMaterialLayerSet.MaterialLayers"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:layerMaterial
+    rdf:type owl:ObjectProperty ;
+    rdfs:domain cr:Layer ;
+    rdfs:range cr:Material ;
+    rdfs:label "layer material"@en ;
+    cr:ifcCounterpart "IfcMaterialLayer.Material"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:partOfBuilding
+    rdf:type owl:ObjectProperty ;
+    rdfs:domain cr:Level ;
+    rdfs:range cr:Building ;
+    rdfs:label "part of building"@en ;
+    cr:ifcCounterpart "IfcRelAggregates (storeys of the building)"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:globalId
+    rdf:type owl:DatatypeProperty ;
+    rdfs:domain cr:Instance ;
+    rdfs:range xsd:string ;
+    rdfs:label "IFC GlobalId"@en ;
+    cr:ifcCounterpart "IfcRoot.GlobalId"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:materialName
+    rdf:type owl:DatatypeProperty ;
+    rdfs:domain cr:Material ;
+    rdfs:range xsd:string ;
+    rdfs:label "material name"@en ;
+    cr:ifcCounterpart "IfcMaterial.Name"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:materialClass
+    rdf:type owl:DatatypeProperty ;
+    rdfs:domain cr:Material ;
+    rdfs:range xsd:string ;
+    rdfs:label "material class"@en ;
+    cr:ifcCounterpart "IfcMaterial.Category"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:keynote
+    rdf:type owl:DatatypeProperty ;
+    rdfs:domain cr:Material ;
+    rdfs:range xsd:string ;
+    rdfs:label "keynote"@en ;
+    cr:ifcCounterpart "no standard attribute; carried as a property"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:density
+    rdf:type owl:DatatypeProperty ;
+    rdfs:domain cr:Material ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "density, kg/m3"@en ;
+    cr:ifcCounterpart "Pset_MaterialCommon.MassDensity"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:layerThickness
+    rdf:type owl:DatatypeProperty ;
+    rdfs:domain cr:Layer ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "layer thickness, m"@en ;
+    cr:ifcCounterpart "IfcMaterialLayer.LayerThickness"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:layerFunction
+    rdf:type owl:DatatypeProperty ;
+    rdfs:domain cr:Layer ;
+    rdfs:range xsd:string ;
+    rdfs:label "layer function, e.g. Structure"@en ;
+    cr:ifcCounterpart "no standard attribute; the export carries Revit's layer function"@en ;
+    cr:part "A"^^xsd:string .
+
+cr:volume
+    rdf:type owl:DatatypeProperty ;
+    rdfs:domain cr:QuantityRecord ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "volume, m3"@en ;
+    cr:ifcCounterpart "IfcElementQuantity, IfcQuantityVolume"@en ;
+    cr:part "B"^^xsd:string .
+
+cr:area
+    rdf:type owl:DatatypeProperty ;
+    rdfs:domain cr:QuantityRecord ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "area, m2"@en ;
+    cr:ifcCounterpart "IfcElementQuantity, IfcQuantityArea"@en ;
+    cr:part "B"^^xsd:string .
+
+cr:length
+    rdf:type owl:DatatypeProperty ;
+    rdfs:domain cr:QuantityRecord ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "length, m"@en ;
+    cr:ifcCounterpart "IfcElementQuantity, IfcQuantityLength"@en ;
+    cr:part "B"^^xsd:string .
+
+cr:count
+    rdf:type owl:DatatypeProperty ;
+    rdfs:domain cr:QuantityRecord ;
+    rdfs:range xsd:integer ;
+    rdfs:label "count"@en ;
+    cr:ifcCounterpart "IfcElementQuantity, IfcQuantityCount"@en ;
+    cr:part "B"^^xsd:string .
+
+cr:mass
+    rdf:type owl:DatatypeProperty ;
+    rdfs:domain cr:QuantityRecord ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "mass, kg, where stated for the use"@en ;
+    cr:ifcCounterpart "IfcElementQuantity, IfcQuantityWeight"@en ;
+    cr:part "B"^^xsd:string .
+
+cr:MaterialUse
+    rdf:type owl:Class ;
+    rdfs:label "material use"@en ;
+    rdfs:comment "One material in one element, the unit that is checked, Mu = (e, m, f, Q): the material m of an element instance e, its function f in that element, such as the structure layer of a wall, and its quantity record Q. A layered wall gives one material use per layer material. Paint, a surface finish without volume, is not assessed."@en ;
+    cr:ifcCounterpart "no single entity; an IfcElement and IfcMaterial pair related by IfcRelAssociatesMaterial, with its IfcMaterialLayer and the element's quantities"@en ;
+    cr:part "B"^^xsd:string ;
+    cr:paperReference "Carbon Readiness Ontology section"@en .
+
+cr:QuantityRecord
+    rdf:type owl:Class ;
+    rdfs:label "quantity record"@en ;
+    rdfs:comment "Volume, area, length or count of a material use, as available."@en ;
+    cr:part "B"^^xsd:string .
+
+cr:element
+    rdf:type owl:ObjectProperty ;
+    rdfs:domain cr:MaterialUse ;
+    rdfs:range cr:Instance ;
+    rdfs:label "element (e)"@en ;
+    cr:part "B"^^xsd:string .
+
+cr:material
+    rdf:type owl:ObjectProperty ;
+    rdfs:domain cr:MaterialUse ;
+    rdfs:range cr:Material ;
+    rdfs:label "material (m)"@en ;
+    cr:part "B"^^xsd:string .
+
+cr:function
+    rdf:type owl:ObjectProperty ;
+    rdfs:domain cr:MaterialUse ;
+    rdfs:range cr:Layer ;
+    rdfs:label "function (f)"@en ;
+    cr:part "B"^^xsd:string .
+
+cr:quantity
+    rdf:type owl:ObjectProperty ;
+    rdfs:domain cr:MaterialUse ;
+    rdfs:range cr:QuantityRecord ;
+    rdfs:label "quantity (Q)"@en ;
+    cr:part "B"^^xsd:string .
+
+cr:status
+    rdf:type owl:ObjectProperty ;
+    rdfs:domain cr:MaterialUse ;
+    rdfs:range cr:ReadinessStatus ;
+    rdfs:label "status"@en ;
+    rdfs:comment "Each material use has exactly one status: the first rule that fails gives it."@en ;
+    cr:part "B"^^xsd:string .
+
+cr:ReadinessStatus
+    rdf:type owl:Class ;
+    rdfs:label "readiness status"@en ;
+    rdfs:comment "While its question is open, a use keeps the status of the rule that failed; the export writes these four failure statuses as Unanswered."@en ;
+    cr:part "B"^^xsd:string .
+
+cr:Ready
+    rdf:type cr:ReadinessStatus ;
+    rdfs:label "Ready"@en ;
+    rdfs:comment "All five rules pass, directly or through the designer's answers; the use carries a carbon figure."@en .
+
+cr:NotPartOfDesign
+    rdf:type cr:ReadinessStatus ;
+    rdfs:label "NotPartOfDesign"@en ;
+    rdfs:comment "Rule E0 fails, or the designer marked the item not part of the design; it raises no question and its volume leaves the model volume."@en .
+
+cr:NoMaterialData
+    rdf:type cr:ReadinessStatus ;
+    rdfs:label "NoMaterialData"@en ;
+    rdfs:comment "Rule E1 fails: the element has geometry but no material."@en .
+
+cr:NameOnly
+    rdf:type cr:ReadinessStatus ;
+    rdfs:label "NameOnly"@en ;
+    rdfs:comment "Rule R1 fails: Revit holds only the material's name."@en .
+
+cr:NeedsDensity
+    rdf:type cr:ReadinessStatus ;
+    rdfs:label "NeedsDensity"@en ;
+    rdfs:comment "Rule R2 fails: the material has no density."@en .
+
+cr:ImplausibleQuantity
+    rdf:type cr:ReadinessStatus ;
+    rdfs:label "ImplausibleQuantity"@en ;
+    rdfs:comment "Rule R3 fails: the quantity fails the layer test or the solid-part test."@en .
+
+cr:BelowCutOff
+    rdf:type cr:ReadinessStatus ;
+    rdfs:label "BelowCutOff"@en ;
+    rdfs:comment "The use's question is below the cut-off and unanswered; it stays listed in the export, and the designer may still answer it."@en .
+
+cr:ReadinessRule
+    rdf:type owl:Class ;
+    rdfs:label "readiness rule"@en ;
+    rdfs:comment "The five rules E0 to R3 are applied to every material use in the same order, and the first rule that fails gives its status. A failure from E1 to R3 becomes a question to the designer; after every answer the rules run again."@en ;
+    cr:part "B"^^xsd:string ;
+    cr:paperReference "Table 2"@en .
+
+cr:statusOnFailure
+    rdf:type owl:ObjectProperty ;
+    rdfs:domain cr:ReadinessRule ;
+    rdfs:range cr:ReadinessStatus ;
+    rdfs:label "status on failure"@en ;
+    cr:part "B"^^xsd:string .
+
+cr:E0
+    rdf:type cr:ReadinessRule ;
+    rdfs:label "E0 Part of the design"@en ;
+    cr:ruleOrder "1"^^xsd:integer ;
+    cr:requirement "The element is part of the design."@en ;
+    cr:test "The element is shown in the active 3D view, whose phase and design-option settings decide which elements are part of the design, and the designer has not marked it not part of the design."@en ;
+    cr:statusOnFailure cr:NotPartOfDesign .
+
+cr:E1
+    rdf:type cr:ReadinessRule ;
+    rdfs:label "E1 Has a material"@en ;
+    cr:ruleOrder "2"^^xsd:integer ;
+    cr:requirement "The element has a material."@en ;
+    cr:test "The element has at least one material use that is not paint."@en ;
+    cr:statusOnFailure cr:NoMaterialData ;
+    cr:question "{Type} has geometry but no material. What is it made of?"@en ;
+    cr:answerOption "A material already in the model, grouped by Revit material class"@en,
+        "Other: the name and Revit material class of a new material"@en,
+        "Not part of the design"@en ;
+    cr:askedAt "Type or family"@en .
+
+cr:R1
+    rdf:type cr:ReadinessRule ;
+    rdfs:label "R1 Known by more than its name"@en ;
+    cr:ruleOrder "3"^^xsd:integer ;
+    cr:requirement "Revit holds more than the material's name."@en ;
+    cr:test "The material has a material class other than empty, Generic, Miscellaneous or Unassigned, a keynote, or a density. Revit's placeholder material Default is asked once per family, or per type for layered system types."@en ;
+    cr:statusOnFailure cr:NameOnly ;
+    cr:question "Revit has only the name “{material}”, with no class or density. What is it made of?"@en ;
+    cr:answerOption "A material already in the model, grouped by Revit material class"@en,
+        "Other: the name and Revit material class of a new material"@en,
+        "Not part of the design"@en ;
+    cr:askedAt "Material; “Default” per family or type"@en .
+
+cr:R2
+    rdf:type cr:ReadinessRule ;
+    rdfs:label "R2 Density known"@en ;
+    cr:ruleOrder "4"^^xsd:integer ;
+    cr:requirement "The material has a density."@en ;
+    cr:test "The density is greater than zero, from Revit's structural asset or from the designer's answer; with a density any declared unit can be reached through the mass."@en ;
+    cr:statusOnFailure cr:NeedsDensity ;
+    cr:question "The model has no density for “{material}”. What is its density?"@en ;
+    cr:answerOption "A density in kg/m³"@en,
+        "Not part of the design"@en ;
+    cr:askedAt "Material"@en .
+
+cr:R3
+    rdf:type cr:ReadinessRule ;
+    rdfs:label "R3 Plausible quantity"@en ;
+    cr:ruleOrder "5"^^xsd:integer ;
+    cr:requirement "The modelled quantity is plausible."@en ;
+    cr:test "Layer test: in a layered type, volume divided by area must match the mean thickness of the type's layers of that material within 10%. Solid-part test: a material of class Metal in a door, window or railing element (categories Doors, Windows, Railings, Top Rails, Handrails, Rails) must not exceed a solid thickness of 10 mm, twice its volume divided by its surface area, because such parts are sheet or hollow sections."@en ;
+    cr:statusOnFailure cr:ImplausibleQuantity ;
+    cr:question "Layer test: “{material}” in {type} is {x} mm thick by volume, but the type’s layer is {y} mm. Is the quantity right? Solid-part test: “{material}” in {family} is {x} mm thick if solid. Parts like this are usually sheet or hollow. Is the quantity right?"@en ;
+    cr:answerOption "Keep: the model is right"@en,
+        "Real mass, kg per element"@en,
+        "Real thickness, mm"@en,
+        "Not part of the design"@en ;
+    cr:askedAt "Type"@en ;
+    cr:threshold "layer tolerance: 0.1"@en ;
+    cr:threshold "solid thickness limit, mm: 10"@en .
+
+cr:CutOff
+    rdf:type owl:NamedIndividual ;
+    rdfs:label "cut-off"@en ;
+    rdfs:comment "Not every gap warrants a question. At the first check, questions are added to the set Qcut in increasing order of their volume Vq for as long as each is under 1% of the model volume V and their total stays within 5%. Materials of class Metal are never cut. The thresholds adapt ISO 21930 and EN 15804 to volume, a heuristic adaptation."@en ;
+    cr:formula "Vq < 0.01 V and sum over q in Qcut of Vq <= 0.05 V"^^xsd:string ;
+    cr:threshold "each question: 0.01"@en,
+        "in total: 0.05"@en ;
+    cr:paperReference "Eq. (1)"@en .
+
+cr:ReadinessMeasure
+    rdf:type owl:Class ;
+    rdfs:label "readiness measure"@en ;
+    cr:part "B"^^xsd:string .
+
+cr:RV
+    rdf:type cr:ReadinessMeasure ;
+    rdfs:label "readiness by volume"@en ;
+    cr:formula "RV = Vready / (V - Vout)"^^xsd:string ;
+    rdfs:comment "Vready is the volume of ready material uses and Vout the volume marked not part of the design. The model is exported only when RV >= 0.95, which applies the 5% limit of the cut-off to all volume that is not ready."@en ;
+    cr:paperReference "Eq. (2)"@en ;
+    cr:threshold "export when RV >= 0.95"@en .
+
+cr:RE
+    rdf:type cr:ReadinessMeasure ;
+    rdfs:label "readiness by element"@en ;
+    cr:formula "RE = Ndone / N"^^xsd:string ;
+    rdfs:comment "N is the number of elements counted and Ndone the number whose material uses are all ready, out of scope or below the cut-off."@en ;
+    cr:paperReference "Eq. (3)"@en .
+
+cr:RC
+    rdf:type cr:ReadinessMeasure ;
+    rdfs:label "carbon-weighted readiness"@en ;
+    cr:formula "RC = Cready / (Cready + Cunready)"^^xsd:string ;
+    rdfs:comment "Cready is the carbon of the ready material uses at P50 and Cunready the estimated carbon of the unanswered uses, so RC depends on how they are assumed to be priced."@en ;
+    cr:paperReference "Eq. (4)"@en .
+
+cr:Answer
+    rdf:type owl:Class ;
+    rdfs:label "answer"@en ;
+    rdfs:comment "A designer's answer to one question, stored in the Revit file with who gave it and when; the model's elements and materials are not changed. An answer only supplies missing evidence, so RV never falls as questions are answered."@en ;
+    cr:part "B"^^xsd:string .

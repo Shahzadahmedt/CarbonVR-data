@@ -1,0 +1,15 @@
+CarbonVR demonstration - D01-D10 - v2 - live run (gpt-6.1-sol asked again) - tolerance 1% - reference: ground truth demo (one for both exports)
+
+D01  C1  WRONG: no figure             Its material, Aluminum-Bison-White, is still unanswered in the model's readiness check, so it has no carbon figure.
+D02  C1  WRONG: no figure             Its material, Metal - Stainless Steel,Polished, is still unanswered in the model's readiness check, so it has no carbon figure.
+D03  C3  WRONG: figures, elements     total 6,235.5 vs 45,706.5 (86.36%) | 4 lit, 31 expected, 4 right | 1/1 match the key
+D04  C3  WRONG: no figure             None of the 17 matching elements has counted carbon - left out: 17 still unanswered in the readiness check.
+D05  C3  CORRECT                      total 54,191.7 vs 54,191.7 (0.00%) | 3 lit, 3 expected, 3 right | 1/1 match the key
+D09  C6  WRONG: no figure             Its material, Aluminum-Bison-White, is still unanswered in the model's readiness check, so it has no carbon figure.
+D10  C7  CORRECT                      expected cannot answer: the model has no lift; Unity: Scope: cannot_answer
+D11  C3  WRONG: figures, elements     total 102,411.7 vs 141,890.1 (27.82%) | 5 lit, 35 expected, 5 right | 1/1 match the key
+D12  C5  WRONG: no figure             None of the 27 matching elements has counted carbon - left out: 27 still unanswered in the readiness check.
+D13  C4  WRONG: figures, elements     top value 2,141.2 vs 5,893.8 (63.67%) | 1 lit, 1 expected, 0 right | 1/1 match the key
+
+Correct: 2/10 (20%)
+Highlighting, mean over 4 answers with a figure: precision 0.750, recall 0.318

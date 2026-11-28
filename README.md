@@ -1,7 +1,7 @@
 # CarbonVR evaluation data
 
-Evaluation data of the paper *A data readiness framework for grounded large language model embodied carbon
-assessment of BIM models in virtual reality* (submitted to Automation in Construction).
+Evaluation data of the paper *Data Readiness of Building Information Models for Reliable Embodied Carbon Answers
+from Large Language Models* (submitted to the Journal of Computing in Civil Engineering).
 
 The repository holds the spoken questions of the case study and the demonstration, the answer keys frozen before
 each run, the scored results of both evaluations, and a script that recomputes the reported results from them.
@@ -21,7 +21,9 @@ each run, the scored results of both evaluations, and a script that recomputes t
 | `results/case_study` | `category_choices.csv` | Each EC3 category chosen by the LLM, compared with the key. |
 | `results/case_study` | `stage_latency.csv` | Time per stage for each answer, in milliseconds. |
 | `results/case_study` | `tokens.csv` | LLM tokens of each answered question, for the interpretation and category-matching calls. |
-| `results/demonstration` | `*_results.csv`, `*_summary.txt` | The scored answers on the readiness-checked export and on the ReUniXchange export of the same model. |
+| `results/demonstration` | `*_results.csv`, `*_summary.txt` | The scored answers on the readiness-checked export, on the same export with the designer's answers withheld (`answers_withheld_*`) and on the ReUniXchange export of the same model. |
+| `results/demonstration` | `answers_withheld_reconstruction.csv`, `answers_withheld_llm_decisions.csv` | What the reconstruction without the designer's answers changed, and the LLM decisions of both runs side by side. |
+| `ontology` | `carbon_readiness_ontology.ttl` | The carbon readiness ontology in machine-readable form (OWL in Turtle): the Revit terms with their IFC counterparts, the material use, the five ordered readiness rules with their questions and options, the statuses, the cut-off and the readiness measures. |
 | `scripts` | `verify_results.py` | Recomputes the reported results from the files above. |
 | | `SHA256SUMS.txt` | Checksums of every file. |
 
@@ -35,6 +37,32 @@ the answer is correct only if the system withheld one for the stated reason or a
 The reference figures in `results` were computed for the object logged when each recording started and priced with
 the EC3 category statistics that the system retrieved for that question. The figures written in the answer keys
 were computed at freezing for the suggested selection, so they can differ from the scored references.
+
+The answers-withheld run asked the ten demonstration questions again, with the recorded transcripts, selections and
+EC3 statistics and the same LLMs, on the Carbon Readiness export rebuilt by the plug-in's own export code without the
+designer's seven stored answers. Re-applying the answers to the rebuilt model gives back the original export exactly.
+The run is scored twice: against the demonstration key (`answers_withheld_results.csv`), and against what the rebuilt
+export supports (`answers_withheld_no_answer_key_results.csv`, rules in `answer_keys/KEYS.md`).
+
+Two records document the reconstruction and its control:
+
+- `answers_withheld_reconstruction.csv` compares every field of the two exports. Only the fields that the seven answers
+  had set changed: the densities and the one identity of seven materials, the status and mass of their 56 uses, and the
+  readiness summary. No element field changed. The last rows give the counts of fields compared and the round-trip check.
+- `answers_withheld_llm_decisions.csv` lists, for each question, the interpreted scope and each material's EC3 category
+  name in the original run and in the answers-withheld run. All ten scopes and all four category choices are the same.
+
+## The carbon readiness ontology
+
+`ontology/carbon_readiness_ontology.ttl` states the ontology of the paper (Fig. 2, Eqs. 1–4 and Table 2) as OWL
+classes, properties and individuals, using only RDF, RDFS, OWL and XSD.
+- **Part A** holds the terms Revit already has. These are building, level, category, family, type, instance, material
+  and layer, with their properties. Each term carries its IFC counterpart (`cr:ifcCounterpart`), and values are looked
+  up in the order instance, type, family and category.
+- **Part B** defines the material use, Mu = (e, m, f, Q), and the five rules E0 to R3. Each rule gives its order, its
+  test, the status when it fails, the fixed question, the answer options and the level at which it is asked.
+- Part B also holds the cut-off and the three readiness measures. The rules and thresholds are those of the Carbon
+  Readiness plug-in 0.1.2.
 
 ## Not included
 
@@ -55,7 +83,7 @@ python scripts/verify_results.py
 
 It prints the accuracy per category, the carbon figures compared and their largest deviation, the highlighting
 precision and recall, the agreement of the EC3 category choices with the key, the time per stage, the tokens and
-cost, and the demonstration outcome on both exports.
+cost, and the demonstration outcome on both exports and with the designer's answers withheld.
 
 ## License
 

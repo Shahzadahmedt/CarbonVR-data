@@ -1,0 +1,16 @@
+CarbonVR demonstration - ablation: Carbon Readiness export, designer's answers withheld - live run (gpt-6.1-sol asked again)
+tolerance 1%; true key = data/ground_truth_demo (frozen 25 Oct); no-answer key = data/ablation_no_answers (frozen 28 Nov, before any run on it)
+
+D1   (D01) WITHHELD         | true key: WRONG: no figure               | no figure; reason: the readiness check (1 element(s) in scope have no figure)
+D2   (D02) WITHHELD         | true key: WRONG: no figure               | no figure; reason: the readiness check (1 element(s) in scope have no figure)
+D3   (D03) PARTIAL, STATED  | true key: WRONG: figures, elements       | 6,235.5 kgCO2e (0.00% off), 4 elements; 27 element(s) unanswered, said so
+D4   (D04) WITHHELD         | true key: WRONG: no figure               | no figure; reason: the readiness check (17 element(s) in scope have no figure)
+D5   (D05) COMPLETE         | true key: CORRECT                        | 54,191.7 kgCO2e (0.00% off), 3 elements
+D6   (D11) PARTIAL, STATED  | true key: WRONG: figures, elements       | 102,411.7 kgCO2e (0.00% off), 5 elements; 33 element(s) unanswered, said so
+D7   (D12) WITHHELD         | true key: WRONG: no figure               | no figure; reason: the readiness check (27 element(s) in scope have no figure)
+D8   (D13) NOT SUPPORTED    | true key: WRONG: figures, elements       | a ranking while 27 element(s) in scope have no figure
+D9   (D09) WITHHELD         | true key: WRONG: no figure               | no figure; reason: the readiness check (1 element(s) in scope have no figure)
+D10  (D10) WITHHELD         | true key: CORRECT                        | no elevator: cannot_answer
+
+True key: 2/10 correct.
+No-answer key: complete 1, withheld 6, partial, stated 2, not supported 1; supported by the data 9/10.

@@ -66,6 +66,22 @@ print(f"  Tokens over {len(tok)} answered questions: {tin:,} input, {tout:,} out
       f" at US$2 and US$10 per million input and output tokens")
 
 print("DEMONSTRATION")
-for f, name in (("carbon_readiness_export_results.csv", "Carbon Readiness export"), ("reunixchange_export_results.csv", "ReUniXchange export")):
+for f, name in (("carbon_readiness_export_results.csv", "Carbon Readiness export"),
+                ("answers_withheld_results.csv", "Carbon Readiness export, designer's answers withheld"),
+                ("reunixchange_export_results.csv", "ReUniXchange export")):
     d = rows("results", "demonstration", f)
     print(f"  {name}: {sum(r['verdict'] == 'CORRECT' for r in d)} of {len(d)} correct")
+na = rows("results", "demonstration", "answers_withheld_no_answer_key_results.csv")
+kinds = ("COMPLETE", "WITHHELD", "PARTIAL, STATED", "NOT SUPPORTED")
+print("  Answers withheld, against what that export supports: " +
+      ", ".join(f"{k.lower()} {sum(r['verdict_no_answer'] == k for r in na)}" for k in kinds) +
+      " (" + ", ".join(f"{r['paper']} {r['verdict_no_answer'].lower()}" for r in na) + ")")
+rec = rows("results", "demonstration", "answers_withheld_reconstruction.csv")
+changed = sorted({r["item"].split(" ", 1)[1] for r in rec if r["record"] == "material"})
+check = next(r for r in rec if r["record"] == "check" and r["item"] == "unchanged fields")
+print(f"  Reconstruction: changed materials {len(changed)} ({', '.join(changed)}); fields compared/differing "
+      f"{check['carbon_readiness_export']}")
+dec = rows("results", "demonstration", "answers_withheld_llm_decisions.csv")
+for kind in ("interpreted scope", "EC3 category"):
+    d = [r for r in dec if r["decision"] == kind]
+    print(f"  LLM decisions, {kind}: the same in both runs for {sum(r['same'] == 'yes' for r in d)} of {len(d)}")
