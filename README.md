@@ -1,7 +1,7 @@
 # CarbonVR evaluation data
 
 Evaluation data of the paper *Data Readiness of Building Information Models for Reliable Embodied Carbon Answers
-from Large Language Models* (submitted to the Journal of Computing in Civil Engineering).
+from Large Language Models*.
 
 The repository holds the spoken questions of the case study and the demonstration, the answer keys frozen before
 each run, the scored results of both evaluations, and a script that recomputes the reported results from them.
