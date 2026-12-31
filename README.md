@@ -4,7 +4,7 @@ Evaluation data of the paper *Data Readiness of Building Information Models for 
 from Large Language Models*.
 
 The repository holds the spoken questions of the case study and the demonstration, the answer keys frozen before
-each run, the scored results of both evaluations, and a script that recomputes the reported results from them.
+each run, the prompts of both LLM calls, the scored results of both evaluations, and a script that recomputes the reported results from them.
 
 ## Contents
 
@@ -23,13 +23,18 @@ each run, the scored results of both evaluations, and a script that recomputes t
 | `results/case_study` | `tokens.csv` | LLM tokens of each answered question, for the interpretation and category-matching calls. |
 | `results/demonstration` | `*_results.csv`, `*_summary.txt` | The scored answers on the readiness-checked export, on the same export with the designer's answers withheld (`answers_withheld_*`) and on the ReUniXchange export of the same model. |
 | `results/demonstration` | `answers_withheld_reconstruction.csv`, `answers_withheld_llm_decisions.csv` | What the reconstruction without the designer's answers changed, and the LLM decisions of both runs side by side. |
+| `results/demonstration` | `stage_latency.csv` | Time per stage for each demonstration answer on both exports, in milliseconds. |
+| `results/demonstration` | `tokens.csv` | LLM tokens of each demonstration answer on both exports, for the interpretation and category-matching calls. |
 | `ontology` | `carbon_readiness_ontology.ttl` | The carbon readiness ontology in machine-readable form (OWL in Turtle): the Revit terms with their IFC counterparts, the material use, the five ordered readiness rules with their questions and options, the statuses, the cut-off and the readiness measures. |
+| `prompts` | `query_interpreter_prompt.txt` | The prompt of the LLM call that turns each spoken question into a structured scope, as sent, with the parts filled in at run time marked. |
+| `prompts` | `category_matcher_prompt.txt` | The prompt of the LLM call that chooses an EC3 category for each material, with the parts filled in at run time marked. It contains no EC3 names, units, masses or descriptions. |
+| `prompts` | `scope_schema.json` | The JSON format of the scope that the interpretation call returns, and how the app reads each key. |
 | `scripts` | `verify_results.py` | Recomputes the reported results from the files above. |
 | | `SHA256SUMS.txt` | Checksums of every file. |
 
 ## How the answers were scored
 
-Every spoken answer was compared with a reference answer computed independently of the system by a separate Python
+Every spoken answer was compared with a reference answer computed separately from the system by a second Python
 implementation, which applies the frozen key to the same export. An answer counts as correct only when every figure
 lies within 1% of the reference and exactly the reference elements are highlighted. Where the key gives no figure,
 the answer is correct only if the system withheld one for the stated reason or asked which object was meant.
